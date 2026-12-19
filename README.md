@@ -1,88 +1,129 @@
-# Bookish AI Guide
+# Agent Skill Blueprints
 
-**Reusable templates for agentic AI systems, agent definitions, skills, workflows, and reference patterns.**
+A collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
-Bookish AI Guide helps teams design specialized, reliable AI assistants with clear responsibilities, reusable capabilities, and consistent quality standards.
+This project starts with one role and one reusable capability: a UI Designer agent and a UI Design skill. The content is intentionally independent of any framework, product, or visual style.
 
-## Repository purpose
+## What an agent and a skill do
 
-This repository is a growing collection of:
-
-- **Agent blueprints** for defining roles, goals, boundaries, and deliverables
-- **Skill templates** for reusable expertise, methods, rules, and quality criteria
-- **Workflow patterns** for coordinating agents and skills across complex tasks
-- **Reference examples** for applying the templates to real-world use cases
-
-## Agents vs. skills
-
-An **agent** defines *who* performs the work. A **skill** defines *how* the work should be performed.
-
-| | Agent | Skill |
+| Artifact | Responsibility | Use when |
 | --- | --- | --- |
-| **Purpose** | Defines a role and responsibilities | Provides a specialized capability |
-| **Answers** | “Who should handle this?” | “How should this be done?” |
-| **Contains** | Goals, boundaries, decision-making, deliverables | Methods, rules, standards, references |
-| **Reuse** | Reused across assignments | Reused across different agents |
+| Agent | Defines a specialist's role, responsibilities, boundaries, and expected deliverables. | A dedicated specialist should own or independently review a task. |
+| Skill | Defines a reusable method, standards, decision criteria, and supporting resources. | Any agent needs that capability, including an agent with a different role. |
+| Project instructions | Provide local conventions, project constraints, and preferred ways of working. | All relevant work must respect project-specific rules. |
 
-For example, a frontend developer agent can use the same UI design skill that an independent UI designer agent uses. The skill provides consistent expertise without conflating it with the agent’s overall role.
+An agent is not merely a long skill, and a skill does not need its own agent. Agents can use several skills, and one skill can be applied by several agents. The host decides whether to load instructions into the current agent or delegate to another agent.
 
-## Example structure
+## First blueprint: UI design
+
+- [UI Designer agent](agents/ui-designer.md): owns the design assignment, selects the mode, respects scope, and returns a usable deliverable.
+- [UI Design skill](skills/ui-design/SKILL.md): supplies the repeatable workflow for usability, visual design, interaction, responsive behavior, accessibility, design systems, and review.
+- [Accessibility reference](skills/ui-design/references/accessibility.md): targeted WCAG 2.2 AA checks, with evidence requirements.
+- [Review checklist](skills/ui-design/references/review-checklist.md): criteria, severity, findings, and verification.
+- [Example project instructions](examples/AGENTS.md): optional project-specific routing example; adapt rather than overwrite existing instructions.
+- [Example prompts and evaluation rubric](examples/ui-design-workflow.md): agent-plus-skill, skill-only, review, and negative-trigger scenarios.
+
+## Repository layout
 
 ```text
-bookish-ai-guide/
+agent-skill-blueprints/
 ├── README.md
-├── agent-skill-blueprints/
-│   ├── agents/
-│   │   └── ui-designer.md
-│   └── skills/
-│       ├── ui-design.md
-│       └── accessibility.md
-└── workflows/
+├── agents/
+│   └── ui-designer.md
+├── skills/
+│   └── ui-design/
+│       ├── SKILL.md
+│       └── references/
+│           ├── accessibility.md
+│           └── review-checklist.md
+├── integrations/
+│   └── codex/
+│       └── ui-designer.toml
+└── examples/
+    ├── AGENTS.md
+    └── ui-design-workflow.md
 ```
 
-> **Note:** The example structure represents the repository’s intended organization. Templates are added incrementally as the collection grows.
+The Markdown agent definition is the canonical role document. The skill follows the open Agent Skills specification. The bundled Codex configuration is an adapter for its native agent format. Agent definitions do not have a single universal execution format; platform-specific configuration is deliberately separated.
 
-## Core components
+## How to use both
 
-### Agent blueprint
+1. Give the agent a product brief and a concrete task.
+2. The UI Designer agent establishes the scope, gathers or inspects context, and loads the UI Design skill.
+3. The skill provides the workflow and the review criteria; references are used when relevant.
+4. The agent delivers the design, refinement, handoff, or findings and states the evidence and limitations.
 
-An agent blueprint should describe:
+Example prompt:
 
-- Its purpose and primary responsibility
-- The problems it is designed to solve
-- Decision-making approach and boundaries
-- Required inputs and expected deliverables
-- Skills or tools it can use
-- Success criteria and quality expectations
+> Use the ui-designer agent with the ui-design skill. Redesign a language-learning dashboard for mobile and desktop. Prioritize lesson continuation, reuse existing tokens, and return a design specification with accessible interaction states.
 
-### Skill blueprint
+For routine work without delegation:
 
-A skill blueprint should describe:
+> Use the ui-design skill to improve this component's hierarchy, responsive layout, and accessible states. Preserve existing behavior.
 
-- The capability or discipline it provides
-- Relevant principles and methodology
-- Rules, constraints, and quality standards
-- Accessibility or security considerations
-- References and examples
-- A clear set of checks or validation steps
+## Install into a target project
 
-## Suggested workflow
+The source layout in this repository is a distribution layout, not automatically a host's discovery directory. Copy the full skill folder, including its references. Do not overwrite existing project configuration or same-named skills without reviewing them. In the following shell commands, run from the root of this blueprint checkout and replace TARGET with the absolute path of your target project's root.
 
-1. Define the task and desired outcome.
-2. Create or select an appropriate agent blueprint.
-3. Attach focused skills for specialized capabilities.
-4. Define the workflow, inputs, and handoffs.
-5. Test outputs against explicit quality criteria.
-6. Refine the templates as use cases evolve.
+### Claude Code
 
-## Contributing
+```bash
+TARGET=/absolute/path/to/your/project
+mkdir -p "$TARGET/.claude/agents" "$TARGET/.claude/skills"
+cp agents/ui-designer.md "$TARGET/.claude/agents/ui-designer.md"
+cp -R skills/ui-design "$TARGET/.claude/skills/"
+```
 
-Contributions are welcome. Add a new template when it:
+Open the copied agent definition. To preload the skill automatically when this subagent starts, add the following field inside its YAML frontmatter, after the description:
 
-- Solves a repeatable problem
-- Clearly separates agent responsibilities from reusable skills
-- Includes practical guidance rather than generic advice
-- Defines boundaries, inputs, outputs, or quality checks
-- Uses consistent structure and terminology
+```yaml
+skills:
+  - ui-design
+```
 
-Keep new additions focused, readable, and easy to adapt to different projects.
+Start Claude Code in the target project and ask it to use the ui-designer agent. The installed skill may also be invoked directly with `/ui-design` or selected by the host based on the request. The preload field is Claude-specific, not part of the portable skill format.
+
+### OpenAI Codex
+
+```bash
+TARGET=/absolute/path/to/your/project
+mkdir -p "$TARGET/.codex/agents" "$TARGET/.agents/skills"
+cp integrations/codex/ui-designer.toml "$TARGET/.codex/agents/ui-designer.toml"
+cp -R skills/ui-design "$TARGET/.agents/skills/"
+```
+
+The [Codex agent adapter](integrations/codex/ui-designer.toml) contains the same role instructions in TOML. Ask Codex to delegate to the ui-designer agent and apply the ui-design skill, or explicitly invoke `$ui-design` without delegation. If useful, merge the relevant parts of the example AGENTS.md into the target project's existing AGENTS.md.
+
+When editing the canonical agent Markdown, update the adapter's name, description, and developer_instructions to match.
+
+### Other tools or manual use
+
+Use the full Markdown role instructions as the specialist's instructions and load the skill folder through the host's supported skill mechanism. Where no skills mechanism exists, include SKILL.md in the task context and provide the relevant reference files when requested. Map agent definitions to the tool's documented format rather than assuming this YAML activates delegation everywhere.
+
+No additional tool permissions or connectors are declared. Rendering, browsing, testing, editing, and delegation depend on the host's actual capabilities and authorization.
+
+## Design philosophy
+
+Make interfaces easy to understand before making them impressive. Favor familiar, consistent behavior, clear action hierarchy, accessible contrast, visible feedback, error prevention, and meaningful originality. Use the existing design system unless a justified change is within scope. Treat validation as evidence, not a formality.
+
+## Sources and inspiration
+
+The instructions in this repository are independently written. They are informed by:
+
+- [Agent Skills specification](https://agentskills.io/specification)
+- [Anthropic's official skills repository](https://github.com/anthropics/skills)
+- [Anthropic frontend-design example](https://github.com/anthropics/skills/tree/main/skills/frontend-design)
+- [Claude Code subagents](https://code.claude.com/docs/en/sub-agents)
+- [Claude Code skills](https://code.claude.com/docs/en/skills)
+- [OpenAI Codex skills](https://developers.openai.com/codex/skills)
+- [OpenAI Codex subagents](https://developers.openai.com/codex/subagents)
+- [OpenAI Codex project instructions](https://developers.openai.com/codex/guides/agents-md)
+- [Nielsen Norman Group usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)
+- [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+- [WAI-ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/)
+
+## Project status
+
+Initial blueprint. The example prompts are provided for evaluation, not as evidence of tested model behavior. Test in your intended platforms and projects before relying on output in production. Review changes in actual rendered interfaces and user flows.
+
+Before publishing, choose a license for the repository (MIT or Apache-2.0 are common options for reusable templates), add a LICENSE file, and confirm any included third-party resources are permitted for redistribution. No third-party assets or copied skill text are included.
