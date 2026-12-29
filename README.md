@@ -1,4 +1,4 @@
-# Agent Skill Blueprints
+# Hi, welcome to this AI guide!
 
 A collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
