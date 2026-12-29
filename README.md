@@ -2,7 +2,7 @@
 
 This is a collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
-This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, and QA Engineer agents, plus reusable UI Design and Code Review skills. The design content is intentionally independent of any framework, product, or visual style.
+This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, and QA Engineer agents, plus reusable UI Design, Code Review, and Testing skills. The design content is intentionally independent of any framework, product, or visual style.
 
 ## What an agent and a skill do
 
@@ -23,6 +23,7 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 - [QA Engineer agent](agents/qa-engineer.md): plans and validates tests, improves regression coverage, and reports evidence-based defects.
 - [UI Design skill](skills/ui-design/SKILL.md): supplies the repeatable workflow for usability, visual design, interaction, responsive behavior, accessibility, design systems, and review.
 - [Code Review skill](skills/code-review/SKILL.md): provides an evidence-based workflow for reviewing code changes for correctness, regressions, and maintainability.
+- [Testing skill](skills/testing/SKILL.md): provides risk-based guidance for test strategy, meaningful test cases, reliable automation, and reporting results.
 - [Accessibility reference](skills/ui-design/references/accessibility.md): targeted WCAG 2.2 AA checks, with evidence requirements.
 - [Review checklist](skills/ui-design/references/review-checklist.md): criteria, severity, findings, and verification.
 - [Example project instructions](examples/AGENTS.md): optional project-specific routing example; adapt rather than overwrite existing instructions.
@@ -45,7 +46,9 @@ agent-skill-blueprints/
 │   │   └── references/
 │   │       ├── accessibility.md
 │   │       └── review-checklist.md
-│   └── code-review/
+│   ├── code-review/
+│   │   └── SKILL.md
+│   └── testing/
 │       └── SKILL.md
 ├── integrations/
 │   └── codex/
