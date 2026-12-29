@@ -144,6 +144,8 @@ A useful workflow specifies:
 
 For example, a feature workflow might have the Full-Stack Engineer inspect the request and propose a plan, wait for a human to approve it, implement the approved scope using relevant skills, and hand the change to QA for validation. A human then reviews the result before merge or deployment. The workflow should define the acceptance checks and a recovery path before any consequential change.
 
+Where a platform supports plugins, these blueprints can also be extended with tool or service integrations. Keep plugin permissions scoped and make consequential external actions explicit.
+
 ## Working with agents and skills
 
 A human sets the goal, scope, and approval boundaries. The agent can investigate, plan, and do the authorized work; the human reviews important decisions and the final result. Skills provide repeatable methods, while the agent applies them to the task.
