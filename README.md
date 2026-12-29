@@ -2,7 +2,7 @@
 
 This is a collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
-This project includes UI Designer and Full-Stack Software Engineer agents, plus reusable UI Design and Code Review skills. The design content is intentionally independent of any framework, product, or visual style.
+This project includes UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, and QA Engineer agents, plus reusable UI Design and Code Review skills. The design content is intentionally independent of any framework, product, or visual style.
 
 ## What an agent and a skill do
 
@@ -18,6 +18,8 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 
 - [UI Designer agent](agents/ui-designer.md): owns the design assignment, selects the mode, respects scope, and returns a usable deliverable.
 - [Full-Stack Software Engineer agent](agents/fullstack-software-engineer.md): implements, debugs, reviews, and extends web applications across the stack.
+- [Cybersecurity Engineer agent](agents/cybersecurity-engineer.md): provides defensive security review, threat modeling, and remediation within authorized scope.
+- [QA Engineer agent](agents/qa-engineer.md): plans and validates tests, improves regression coverage, and reports evidence-based defects.
 - [UI Design skill](skills/ui-design/SKILL.md): supplies the repeatable workflow for usability, visual design, interaction, responsive behavior, accessibility, design systems, and review.
 - [Code Review skill](skills/code-review/SKILL.md): provides an evidence-based workflow for reviewing code changes for correctness, regressions, and maintainability.
 - [Accessibility reference](skills/ui-design/references/accessibility.md): targeted WCAG 2.2 AA checks, with evidence requirements.
@@ -31,7 +33,9 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 agent-skill-blueprints/
 ├── README.md
 ├── agents/
+│   ├── cybersecurity-engineer.md
 │   ├── fullstack-software-engineer.md
+│   ├── qa-engineer.md
 │   └── ui-designer.md
 ├── skills/
 │   ├── ui-design/
