@@ -31,6 +31,7 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 - [Security Review skill](skills/security-review/SKILL.md): provides defensive, evidence-based guidance for authorized security reviews and safe remediation.
 - [Documentation skill](skills/documentation/SKILL.md): guides accurate, task-oriented documentation and docs-as-code validation.
 - [Operational Reliability skill](skills/operational-reliability/SKILL.md): guides service objectives, observability, resilience, recovery, and safe incident readiness.
+- [Accessibility reference](skills/ui-design/references/accessibility.md): provides focused WCAG 2.2 AA checks and evidence guidance for UI work.
 - [Review checklist](skills/ui-design/references/review-checklist.md): criteria, severity, findings, and verification.
 - [Example project instructions](examples/AGENTS.md): optional project-specific routing example; adapt rather than overwrite existing instructions.
 - [Example prompts and evaluation rubric](examples/ui-design-workflow.md): agent-plus-skill, skill-only, review, and negative-trigger scenarios.
