@@ -150,6 +150,12 @@ Where a platform supports plugins, these blueprints can also be extended with to
 
 A **Dot** is ChatGPT's always-on agent for ongoing work across tools and projects. It can keep working between conversations and ask you for input when a decision needs you. Unlike the portable agent definitions in this repository, a Dot is a ChatGPT product feature with its own cloud computer and browser; availability and connected capabilities depend on your account and settings. Give it clear scope and review its results. See [OpenAI's Dots guide](https://learn.chatgpt.com/docs/dots).
 
+## ChatGPT plan pricing
+
+ChatGPT offers free and paid individual plans, plus plans for organizations. Prices, features, usage limits, and availability can vary by country, currency, billing platform, and workspace. Compare current options on [OpenAI's pricing page](https://chatgpt.com/pricing/). ChatGPT subscriptions do not generally include API usage, which is billed separately.
+
+*Pricing information last checked: December 29, 2026.*
+
 ## Permission modes
 
 Permission modes set how an agent may perform local actions, such as editing files, running commands, or accessing the internet. Four modes are described in the current ChatGPT and Codex guidance:
