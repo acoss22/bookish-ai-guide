@@ -146,6 +146,23 @@ For example, a feature workflow might have the Full-Stack Engineer inspect the r
 
 Where a platform supports plugins, these blueprints can also be extended with tool or service integrations. Keep plugin permissions scoped and make consequential external actions explicit.
 
+## Permission modes
+
+Permission modes set how an agent may perform local actions, such as editing files, running commands, or accessing the internet. Four modes are described in the current ChatGPT and Codex guidance:
+
+- **Ask for approval:** Pause for your approval for actions such as editing files outside the workspace or using the internet. Choose this when you want to review those requests yourself.
+- **Approve for me:** Send eligible approval requests to automatic review. It uses the same workspace-write sandbox as Ask for approval; it is not unrestricted access.
+- **Full access:** Allow unrestricted access to the internet and files on the computer. This has the broadest impact; use only when you intentionally accept that level of access.
+- **Custom (`config.toml`):** Use sandbox and approval rules defined in a custom configuration.
+
+The **sandbox** sets which files and network resources the agent can access; **approvals** set when it pauses or routes a request for automatic review. These are separate controls. Available modes can vary by client, environment, configuration, and organization policy, so check the active settings before starting consequential work. Prefer the least permissive mode that supports the task.
+
+See [OpenAI's permission modes guide](https://learn.chatgpt.com/docs/permission-modes) for current behavior and setup details.
+
+## What is a sandbox?
+
+A sandbox is a constrained environment for an agent's local actions. It defines what files, commands, and network resources the agent can access; tools it launches, such as Git or test runners, inherit those limits. If an action goes beyond the sandbox, the approval policy determines whether it pauses for review. A sandbox limits access, but does not guarantee that an action or result is correct. See [OpenAI's sandbox guide](https://learn.chatgpt.com/docs/sandboxing).
+
 ## Working with agents and skills
 
 A human sets the goal, scope, and approval boundaries. The agent can investigate, plan, and do the authorized work; the human reviews important decisions and the final result. Skills provide repeatable methods, while the agent applies them to the task.
