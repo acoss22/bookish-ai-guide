@@ -94,16 +94,24 @@ agent-skill-blueprints/
 
 The Markdown agent definition is the canonical role document. The skill follows the open Agent Skills specification. The bundled Codex configuration is an adapter for its native agent format. Agent definitions do not have a single universal execution format; platform-specific configuration is deliberately separated.
 
-## How to use both
+## Working with agents and skills
 
-1. Give the agent a product brief and a concrete task.
-2. The UI Designer agent establishes the scope, gathers or inspects context, and loads the UI Design skill.
-3. The skill provides the workflow and the review criteria; references are used when relevant.
-4. The agent delivers the design, refinement, handoff, or findings and states the evidence and limitations.
+A human sets the goal, scope, and approval boundaries. The agent can investigate, plan, and do the authorized work; the human reviews important decisions and the final result. Skills provide repeatable methods, while the agent applies them to the task.
+
+For complex, multi-step, or consequential work:
+
+1. **Set direction:** State the goal, relevant context and sources, success criteria, and boundaries. Clarify what must remain unchanged.
+2. **Plan first:** Ask the agent to inspect the available information and propose a plan, including dependencies, risks, checks, and recovery. Do not treat “then” as implicit permission: define the condition that allows the next phase to begin.
+3. **Review and approve:** Check that the plan meets the goal and that the agent has the information and access it needs. Approve the plan and scope before delegating execution. If information or authority is missing, have the agent ask rather than guess or proceed.
+4. **Execute within scope:** The agent should report blockers and unexpected risks. Require human approval before actions that publish, deploy, affect shared or production systems, or are difficult to reverse.
+5. **Verify and review:** Ask for the changed files or artifacts, checks actually performed, results, remaining risks, and a concise explanation of how the outcome meets the success criteria. Review the result before relying on or sharing it.
+6. **Recover if needed:** Before work that changes state, ask the agent to explain what can be rolled back, how, by whom, and under what conditions. Confirm that a backup, checkpoint, or other recovery path is available. If the agent cannot safely roll back, it should stop before acting and propose a recovery plan for human approval.
+
+For small, reversible tasks, a clear direct request may be enough; use the full plan-and-approval cycle when risk or uncertainty warrants it.
 
 Example prompt:
 
-> Use the ui-designer agent with the ui-design skill. Redesign a language-learning dashboard for mobile and desktop. Prioritize lesson continuation, reuse existing tokens, and return a design specification with accessible interaction states.
+> Use the ui-designer agent with the ui-design and accessibility skills. First propose a plan to redesign a language-learning dashboard for mobile and desktop. Prioritize lesson continuation, reuse existing tokens, and include accessible interaction states. Define the success criteria, information needed, validation, and rollback approach. Wait for my approval before making changes.
 
 For routine work without delegation:
 
