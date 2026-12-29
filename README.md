@@ -2,7 +2,7 @@
 
 A collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
-This project includes a UI Designer agent and reusable UI Design and Code Review skills. The design content is intentionally independent of any framework, product, or visual style.
+This project includes UI Designer and Full-Stack Software Engineer agents, plus reusable UI Design and Code Review skills. The design content is intentionally independent of any framework, product, or visual style.
 
 ## What an agent and a skill do
 
@@ -17,6 +17,7 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 ## Included blueprints
 
 - [UI Designer agent](agents/ui-designer.md): owns the design assignment, selects the mode, respects scope, and returns a usable deliverable.
+- [Full-Stack Software Engineer agent](agents/fullstack-software-engineer.md): implements, debugs, reviews, and extends web applications across the stack.
 - [UI Design skill](skills/ui-design/SKILL.md): supplies the repeatable workflow for usability, visual design, interaction, responsive behavior, accessibility, design systems, and review.
 - [Code Review skill](skills/code-review/SKILL.md): provides an evidence-based workflow for reviewing code changes for correctness, regressions, and maintainability.
 - [Accessibility reference](skills/ui-design/references/accessibility.md): targeted WCAG 2.2 AA checks, with evidence requirements.
@@ -30,6 +31,7 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 agent-skill-blueprints/
 ├── README.md
 ├── agents/
+│   ├── fullstack-software-engineer.md
 │   └── ui-designer.md
 ├── skills/
 │   ├── ui-design/
