@@ -154,6 +154,8 @@ No additional tool permissions or connectors are declared. Rendering, browsing, 
 
 Make interfaces easy to understand before making them impressive. Favor familiar, consistent behavior, clear action hierarchy, accessible contrast, visible feedback, error prevention, and meaningful originality. Use the existing design system unless a justified change is within scope. Treat validation as evidence, not a formality.
 
+When implementing UI components, prefer Atomic Design (atoms, molecules, organisms, templates, and pages) as an organization guideline. Follow the project's existing component architecture and avoid adding layers where they create unnecessary indirection.
+
 ## Sources and inspiration
 
 The instructions in this repository are independently written. They are informed by:

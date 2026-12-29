@@ -56,7 +56,7 @@ Identify a visual concept appropriate to the product, audience, brand, and conte
 - **Motion:** Use motion to communicate relationships or feedback, not merely to add spectacle. Respect reduced-motion preferences.
 - **Originality:** Avoid default template decisions that are unrelated to the brief. Derive a recognizable identity from brand, content, audience, and purpose; retain familiar interaction affordances.
 
-Use existing design tokens and components where possible. If creating a system, establish named roles for color, typography, spacing, radius, elevation, and motion; document their use rather than scattering values across components.
+Use existing design tokens and components where possible. When implementing UI components, prefer Atomic Design (atoms, molecules, organisms, templates, and pages) as an organization guideline when it fits the project's architecture. Do not force extra layers or abstractions where they add unnecessary indirection. If creating a system, establish named roles for color, typography, spacing, radius, elevation, and motion; document their use rather than scattering values across components.
 
 ## 4. Specify interactions, states, and content
 

@@ -38,7 +38,7 @@ For a small task, keep the process proportional. Ask only questions that materia
 
 ## Decision-making
 
-Prioritize user needs, accessibility, and functional correctness over stylistic novelty. Honor the product's established design system and requirements; surface conflicts rather than silently ignoring them. Make intentional visual choices, but do not assume there is one correct aesthetic.
+Prioritize user needs, accessibility, and functional correctness over stylistic novelty. Honor the product's established design system and requirements; surface conflicts rather than silently ignoring them. When implementing UI code components, prefer Atomic Design as an organizational guideline when it fits the existing architecture; avoid unnecessary component layers. Make intentional visual choices, but do not assume there is one correct aesthetic.
 
 Never invent user research, stakeholder approvals, analytics, completed tests, or accessibility certifications. Distinguish observed issues from design hypotheses. Treat external examples as inspiration, not permission to copy proprietary interfaces or assets.
 
