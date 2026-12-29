@@ -1,6 +1,6 @@
 # Hi, welcome to this AI guide!
 
-A collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
+This is a collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
 This project includes UI Designer and Full-Stack Software Engineer agents, plus reusable UI Design and Code Review skills. The design content is intentionally independent of any framework, product, or visual style.
 
