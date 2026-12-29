@@ -2,7 +2,7 @@
 
 This is a collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
-This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, and QA Engineer agents, plus reusable UI Design, Code Review, Testing, and Accessibility skills. The design content is intentionally independent of any framework, product, or visual style.
+This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, and QA Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, and Security Review skills. The design content is intentionally independent of any framework, product, or visual style.
 
 ## What an agent and a skill do
 
@@ -25,6 +25,7 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 - [Code Review skill](skills/code-review/SKILL.md): provides an evidence-based workflow for reviewing code changes for correctness, regressions, and maintainability.
 - [Testing skill](skills/testing/SKILL.md): provides risk-based guidance for test strategy, meaningful test cases, reliable automation, and reporting results.
 - [Accessibility skill](skills/accessibility/SKILL.md): provides practical guidance for inclusive design, WCAG evaluation, and accessible remediation.
+- [Security Review skill](skills/security-review/SKILL.md): provides defensive, evidence-based guidance for authorized security reviews and safe remediation.
 - [Review checklist](skills/ui-design/references/review-checklist.md): criteria, severity, findings, and verification.
 - [Example project instructions](examples/AGENTS.md): optional project-specific routing example; adapt rather than overwrite existing instructions.
 - [Example prompts and evaluation rubric](examples/ui-design-workflow.md): agent-plus-skill, skill-only, review, and negative-trigger scenarios.
@@ -49,6 +50,8 @@ agent-skill-blueprints/
 │   ├── code-review/
 │   │   └── SKILL.md
 │   ├── accessibility/
+│   │   └── SKILL.md
+│   ├── security-review/
 │   │   └── SKILL.md
 │   └── testing/
 │       └── SKILL.md

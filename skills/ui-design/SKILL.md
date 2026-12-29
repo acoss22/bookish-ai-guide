@@ -15,6 +15,7 @@ Apply this workflow to a new design, redesign, component, or review. Scale the d
 | `code-review` | [skills/code-review/SKILL.md](../code-review/SKILL.md) | Evidence-based review of code changes for correctness, regressions, and maintainability. |
 | `testing` | [skills/testing/SKILL.md](../testing/SKILL.md) | Risk-based test planning, reliable test cases, regression checks, and evidence-based results. |
 | `accessibility` | [skills/accessibility/SKILL.md](../accessibility/SKILL.md) | Inclusive interaction and content, practical accessibility evaluation, and remediation guidance. |
+| `security-review` | [skills/security-review/SKILL.md](../security-review/SKILL.md) | Defensive, evidence-based review of software changes and architecture. |
 
 Each additional skill should be maintained in a separate `SKILL.md` file with a unique `name` in its YAML frontmatter. Keep supporting materials such as references, scripts, and assets alongside that skill.
 
