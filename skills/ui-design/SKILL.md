@@ -11,8 +11,8 @@ Apply this workflow to a new design, redesign, component, or review. Scale the d
 
 | Skill | File | Purpose |
 | --- | --- | --- |
-| `ui-design` | [SKILL.md](SKILL.md) | Usability, visual design, interaction, responsive behavior, accessibility, design systems, and design review. |
-| `code-review` | [skills/code-review/SKILL.md](skills/code-review/SKILL.md) | Evidence-based review of code changes for correctness, regressions, and maintainability. |
+| `ui-design` | [skills/ui-design/SKILL.md](SKILL.md) | Usability, visual design, interaction, responsive behavior, accessibility, design systems, and design review. |
+| `code-review` | [skills/code-review/SKILL.md](../code-review/SKILL.md) | Evidence-based review of code changes for correctness, regressions, and maintainability. |
 
 Each additional skill should be maintained in a separate `SKILL.md` file with a unique `name` in its YAML frontmatter. Keep supporting materials such as references, scripts, and assets alongside that skill.
 
