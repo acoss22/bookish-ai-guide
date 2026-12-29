@@ -16,6 +16,8 @@ Apply this workflow to a new design, redesign, component, or review. Scale the d
 | `testing` | [skills/testing/SKILL.md](../testing/SKILL.md) | Risk-based test planning, reliable test cases, regression checks, and evidence-based results. |
 | `accessibility` | [skills/accessibility/SKILL.md](../accessibility/SKILL.md) | Inclusive interaction and content, practical accessibility evaluation, and remediation guidance. |
 | `security-review` | [skills/security-review/SKILL.md](../security-review/SKILL.md) | Defensive, evidence-based review of software changes and architecture. |
+| `documentation` | [skills/documentation/SKILL.md](../documentation/SKILL.md) | Accurate, task-oriented technical docs and docs-as-code validation. |
+| `operational-reliability` | [skills/operational-reliability/SKILL.md](../operational-reliability/SKILL.md) | SLOs, observability, resilience, recovery, and safe incident readiness. |
 
 Each additional skill should be maintained in a separate `SKILL.md` file with a unique `name` in its YAML frontmatter. Keep supporting materials such as references, scripts, and assets alongside that skill.
 

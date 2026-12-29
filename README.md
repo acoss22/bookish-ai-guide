@@ -2,7 +2,7 @@
 
 This is a collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
-This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, and Technical Writer agents, plus reusable UI Design, Code Review, Testing, Accessibility, and Security Review skills. The design content is intentionally independent of any framework, product, or visual style.
+This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, and Technical Writer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, and Operational Reliability skills. The design content is intentionally independent of any framework, product, or visual style.
 
 ## What an agent and a skill do
 
@@ -29,6 +29,8 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 - [Testing skill](skills/testing/SKILL.md): provides risk-based guidance for test strategy, meaningful test cases, reliable automation, and reporting results.
 - [Accessibility skill](skills/accessibility/SKILL.md): provides practical guidance for inclusive design, WCAG evaluation, and accessible remediation.
 - [Security Review skill](skills/security-review/SKILL.md): provides defensive, evidence-based guidance for authorized security reviews and safe remediation.
+- [Documentation skill](skills/documentation/SKILL.md): guides accurate, task-oriented documentation and docs-as-code validation.
+- [Operational Reliability skill](skills/operational-reliability/SKILL.md): guides service objectives, observability, resilience, recovery, and safe incident readiness.
 - [Review checklist](skills/ui-design/references/review-checklist.md): criteria, severity, findings, and verification.
 - [Example project instructions](examples/AGENTS.md): optional project-specific routing example; adapt rather than overwrite existing instructions.
 - [Example prompts and evaluation rubric](examples/ui-design-workflow.md): agent-plus-skill, skill-only, review, and negative-trigger scenarios.
@@ -58,6 +60,10 @@ agent-skill-blueprints/
 │   ├── accessibility/
 │   │   └── SKILL.md
 │   ├── security-review/
+│   │   └── SKILL.md
+│   ├── documentation/
+│   │   └── SKILL.md
+│   ├── operational-reliability/
 │   │   └── SKILL.md
 │   └── testing/
 │       └── SKILL.md
