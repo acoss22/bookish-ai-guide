@@ -2,7 +2,7 @@
 
 This is a collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
-This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, and QA Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, and Security Review skills. The design content is intentionally independent of any framework, product, or visual style.
+This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, and Technical Writer agents, plus reusable UI Design, Code Review, Testing, Accessibility, and Security Review skills. The design content is intentionally independent of any framework, product, or visual style.
 
 ## What an agent and a skill do
 
@@ -16,6 +16,9 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 
 ## Included blueprints
 
+- [DevOps Engineer agent](agents/devops-engineer.md): improves CI/CD, infrastructure automation, deployment workflows, and developer platforms.
+- [Site Reliability Engineer agent](agents/site-reliability-engineer.md): focuses on production reliability, observability, service objectives, and incident readiness.
+- [Technical Writer agent](agents/technical-writer.md): creates and maintains accurate, audience-focused technical documentation.
 - [UX Specialist agent](agents/ux-specialist.md): focuses on user needs, journeys, information architecture, and usability evaluation.
 - [UI Designer agent](agents/ui-designer.md): owns the design assignment, selects the mode, respects scope, and returns a usable deliverable.
 - [Full-Stack Software Engineer agent](agents/fullstack-software-engineer.md): implements, debugs, reviews, and extends web applications across the stack.
@@ -37,8 +40,11 @@ agent-skill-blueprints/
 ├── README.md
 ├── agents/
 │   ├── cybersecurity-engineer.md
+│   ├── devops-engineer.md
 │   ├── fullstack-software-engineer.md
 │   ├── qa-engineer.md
+│   ├── site-reliability-engineer.md
+│   ├── technical-writer.md
 │   ├── ux-specialist.md
 │   └── ui-designer.md
 ├── skills/
