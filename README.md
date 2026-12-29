@@ -1,6 +1,6 @@
 # Hi, welcome to this AI guide!
 
-This is a collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
+This is a collection of reusable AI agent definitions, skills, workflows, model guidance, and reference templates for building specialized, reliable AI assistants.
 
 This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, Technical Writer, and Prompt Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, Operational Reliability, and Prompting skills. The design content is intentionally independent of any framework, product, or visual style.
 
@@ -33,6 +33,7 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 - [Documentation skill](skills/documentation/SKILL.md): guides accurate, task-oriented documentation and docs-as-code validation.
 - [Operational Reliability skill](skills/operational-reliability/SKILL.md): guides service objectives, observability, resilience, recovery, and safe incident readiness.
 - [Prompting skill](skills/prompting/SKILL.md): guides prompts that clearly state goal, context, output, and boundaries.
+- [OpenAI model guide](models/openai.md): explains when to choose GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, or GPT-6 Luna.
 - [Accessibility reference](skills/ui-design/references/accessibility.md): provides focused WCAG 2.2 AA checks and evidence guidance for UI work.
 - [Review checklist](skills/ui-design/references/review-checklist.md): criteria, severity, findings, and verification.
 - [Example project instructions](examples/AGENTS.md): optional project-specific routing example; adapt rather than overwrite existing instructions.
@@ -84,6 +85,8 @@ agent-skill-blueprints/
 │   │   └── SKILL.md
 │   └── testing/
 │       └── SKILL.md
+├── models/
+│   └── openai.md
 ├── integrations/
 │   └── codex/
 │       └── ui-designer.toml
