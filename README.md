@@ -97,6 +97,36 @@ agent-skill-blueprints/
 
 The Markdown agent definition is the canonical role document. The skill follows the open Agent Skills specification. The bundled Codex configuration is an adapter for its native agent format. Agent definitions do not have a single universal execution format; platform-specific configuration is deliberately separated.
 
+## Build a custom skill
+
+A skill is a reusable workflow for a capability that may be needed by more than one agent. Start with a repeatable task and clear activation conditions; keep role, persona, and broad ownership in an agent definition instead.
+
+1. Create a folder such as `skills/my-skill/` with a `SKILL.md` file.
+2. Add frontmatter with a unique, lowercase, hyphenated `name` and a `description` that says what the skill does and when to use it.
+3. Write concise, actionable instructions: the workflow, decision criteria, important boundaries, and expected output.
+4. Put substantial supporting material in nearby `references/`, `scripts/`, or `assets/` directories and link to it from `SKILL.md`. Keep the main instructions focused.
+5. Test the skill with representative requests that should activate it and nearby requests that should not. Check whether the instructions produce the intended result, then refine the description and workflow.
+6. Add the skill to the README and available-skills catalog, and update relevant agents to point to it.
+
+Minimal starting point:
+
+```markdown
+---
+name: my-skill
+description: Help with [capability]. Use when [specific task or trigger].
+---
+
+# My Skill
+
+## Workflow
+
+1. Establish the task and relevant context.
+2. Apply the method and check the result.
+3. Report the outcome, evidence, and limitations.
+```
+
+See the [Agent Skills specification](https://agentskills.io/specification) for the portable skill format.
+
 ## Working with agents and skills
 
 A human sets the goal, scope, and approval boundaries. The agent can investigate, plan, and do the authorized work; the human reviews important decisions and the final result. Skills provide repeatable methods, while the agent applies them to the task.
