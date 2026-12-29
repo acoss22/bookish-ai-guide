@@ -2,7 +2,7 @@
 
 This is a collection of reusable AI agent definitions, skills, workflows, and reference templates for building specialized, reliable AI assistants.
 
-This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, and Technical Writer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, and Operational Reliability skills. The design content is intentionally independent of any framework, product, or visual style.
+This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, Technical Writer, and Prompt Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, Operational Reliability, and Prompting skills. The design content is intentionally independent of any framework, product, or visual style.
 
 ## What an agent and a skill do
 
@@ -19,6 +19,7 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 - [DevOps Engineer agent](agents/devops-engineer.md): improves CI/CD, infrastructure automation, deployment workflows, and developer platforms.
 - [Site Reliability Engineer agent](agents/site-reliability-engineer.md): focuses on production reliability, observability, service objectives, and incident readiness.
 - [Technical Writer agent](agents/technical-writer.md): creates and maintains accurate, audience-focused technical documentation.
+- [Prompt Engineer agent](agents/prompt-engineer.md): designs, reviews, and refines clear, reusable prompts and evaluation criteria.
 - [UX Specialist agent](agents/ux-specialist.md): focuses on user needs, journeys, information architecture, and usability evaluation.
 - [UI Designer agent](agents/ui-designer.md): owns the design assignment, selects the mode, respects scope, and returns a usable deliverable.
 - [Full-Stack Software Engineer agent](agents/fullstack-software-engineer.md): implements, debugs, reviews, and extends web applications across the stack.
@@ -31,10 +32,22 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 - [Security Review skill](skills/security-review/SKILL.md): provides defensive, evidence-based guidance for authorized security reviews and safe remediation.
 - [Documentation skill](skills/documentation/SKILL.md): guides accurate, task-oriented documentation and docs-as-code validation.
 - [Operational Reliability skill](skills/operational-reliability/SKILL.md): guides service objectives, observability, resilience, recovery, and safe incident readiness.
+- [Prompting skill](skills/prompting/SKILL.md): guides prompts that clearly state goal, context, output, and boundaries.
 - [Accessibility reference](skills/ui-design/references/accessibility.md): provides focused WCAG 2.2 AA checks and evidence guidance for UI work.
 - [Review checklist](skills/ui-design/references/review-checklist.md): criteria, severity, findings, and verification.
 - [Example project instructions](examples/AGENTS.md): optional project-specific routing example; adapt rather than overwrite existing instructions.
 - [Example prompts and evaluation rubric](examples/ui-design-workflow.md): agent-plus-skill, skill-only, review, and negative-trigger scenarios.
+
+## Prompting
+
+Start with the result you need. For larger tasks, include the parts that matter:
+
+- **Goal:** What should ChatGPT do?
+- **Context:** What information or sources will help?
+- **Output:** What format, length, or level of detail do you need?
+- **Boundaries:** What must stay unchanged? What should ChatGPT avoid or check with you before it acts?
+
+Use only the parts that are useful; a short prompt is often enough. Review the response and refine it with a specific follow-up. For the full workflow, see the [Prompting skill](skills/prompting/SKILL.md) and [OpenAI's prompting guide](https://learn.chatgpt.com/docs/prompting).
 
 ## Repository layout
 
@@ -48,6 +61,7 @@ agent-skill-blueprints/
 │   ├── qa-engineer.md
 │   ├── site-reliability-engineer.md
 │   ├── technical-writer.md
+│   ├── prompt-engineer.md
 │   ├── ux-specialist.md
 │   └── ui-designer.md
 ├── skills/
@@ -65,6 +79,8 @@ agent-skill-blueprints/
 │   ├── documentation/
 │   │   └── SKILL.md
 │   ├── operational-reliability/
+│   │   └── SKILL.md
+│   ├── prompting/
 │   │   └── SKILL.md
 │   └── testing/
 │       └── SKILL.md
