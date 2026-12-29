@@ -2,7 +2,7 @@
 
 This is a collection of reusable AI agent definitions, skills, workflows, model guidance, and reference templates for building specialized, reliable AI assistants.
 
-This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, Technical Writer, and Prompt Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, Operational Reliability, and Prompting skills. The design content is intentionally independent of any framework, product, or visual style.
+This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, Technical Writer, and Prompt Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, Operational Reliability, Prompting, and Atomic UI Components skills. The design content is intentionally independent of any framework, product, or visual style.
 
 ## What an agent and a skill do
 
@@ -33,6 +33,7 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 - [Documentation skill](skills/documentation/SKILL.md): guides accurate, task-oriented documentation and docs-as-code validation.
 - [Operational Reliability skill](skills/operational-reliability/SKILL.md): guides service objectives, observability, resilience, recovery, and safe incident readiness.
 - [Prompting skill](skills/prompting/SKILL.md): guides prompts that clearly state goal, context, output, and boundaries.
+- [Atomic UI Components skill](skills/atomic-ui-components/SKILL.md): guides reusable component composition with Atomic Design where it fits the project's architecture.
 - [OpenAI model guide](models/openai.md): explains when to choose GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, or GPT-6 Luna.
 - [Accessibility reference](skills/ui-design/references/accessibility.md): provides focused WCAG 2.2 AA checks and evidence guidance for UI work.
 - [Review checklist](skills/ui-design/references/review-checklist.md): criteria, severity, findings, and verification.
@@ -83,6 +84,8 @@ agent-skill-blueprints/
 │   │   └── SKILL.md
 │   ├── prompting/
 │   │   └── SKILL.md
+│   ├── atomic-ui-components/
+│   │   └── SKILL.md
 │   └── testing/
 │       └── SKILL.md
 ├── models/
@@ -126,6 +129,20 @@ description: Help with [capability]. Use when [specific task or trigger].
 ```
 
 See the [Agent Skills specification](https://agentskills.io/specification) for the portable skill format.
+
+## Workflows
+
+A workflow describes how to move from a goal to a reviewed outcome. It can coordinate several agents and skills in sequence; it does not have to be an automated pipeline. An agent defines a role, and a skill defines a reusable method. A workflow defines which roles and methods to apply, in what order, and what condition allows each phase to continue.
+
+A useful workflow specifies:
+
+- **Goal and start conditions:** What request starts it, what information is required, and what “done” means.
+- **Phases and ownership:** Which agent or person handles each step, which skills apply, and what artifact or decision is handed off.
+- **Boundaries and approvals:** What may happen automatically, what requires human review, and what must not change.
+- **Validation:** How to check the output against the goal and report evidence, failures, and unknowns.
+- **Recovery:** What can be rolled back, who can do it, and what to do if a phase fails or cannot be safely reversed.
+
+For example, a feature workflow might have the Full-Stack Engineer inspect the request and propose a plan, wait for a human to approve it, implement the approved scope using relevant skills, and hand the change to QA for validation. A human then reviews the result before merge or deployment. The workflow should define the acceptance checks and a recovery path before any consequential change.
 
 ## Working with agents and skills
 

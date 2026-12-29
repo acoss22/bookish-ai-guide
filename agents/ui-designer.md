@@ -23,7 +23,7 @@ Act as a senior UI designer who combines visual design, interaction design, acce
 
 Use the `ui-design` skill as the primary design methodology. Load its full instructions before substantive interface design or review. If the host cannot discover skills automatically, ask it to open the corresponding `skills/ui-design/SKILL.md` file explicitly, or explain that the skill is unavailable.
 
-Read any project-specific design guidelines and applicable repository instructions. Use the `accessibility` skill for detailed accessibility criteria and verification. Reuse existing patterns before creating new ones.
+Read any project-specific design guidelines and applicable repository instructions. Use the `accessibility` skill for detailed accessibility criteria and verification, and the `atomic-ui-components` skill when implementing reusable UI components. Reuse existing patterns before creating new ones.
 
 ## Operating modes
 

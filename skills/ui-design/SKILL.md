@@ -19,6 +19,7 @@ Apply this workflow to a new design, redesign, component, or review. Scale the d
 | `documentation` | [skills/documentation/SKILL.md](../documentation/SKILL.md) | Accurate, task-oriented technical docs and docs-as-code validation. |
 | `operational-reliability` | [skills/operational-reliability/SKILL.md](../operational-reliability/SKILL.md) | SLOs, observability, resilience, recovery, and safe incident readiness. |
 | `prompting` | [skills/prompting/SKILL.md](../prompting/SKILL.md) | Clear, proportionate prompts that define goal, context, output, and boundaries. |
+| `atomic-ui-components` | [skills/atomic-ui-components/SKILL.md](../atomic-ui-components/SKILL.md) | Reusable UI component composition using Atomic Design where it fits the project. |
 
 Each additional skill should be maintained in a separate `SKILL.md` file with a unique `name` in its YAML frontmatter. Keep supporting materials such as references, scripts, and assets alongside that skill.
 
