@@ -146,6 +146,10 @@ For example, a feature workflow might have the Full-Stack Engineer inspect the r
 
 Where a platform supports plugins, these blueprints can also be extended with tool or service integrations. Keep plugin permissions scoped and make consequential external actions explicit.
 
+## ChatGPT Dots
+
+A **Dot** is ChatGPT's always-on agent for ongoing work across tools and projects. It can keep working between conversations and ask you for input when a decision needs you. Unlike the portable agent definitions in this repository, a Dot is a ChatGPT product feature with its own cloud computer and browser; availability and connected capabilities depend on your account and settings. Give it clear scope and review its results. See [OpenAI's Dots guide](https://learn.chatgpt.com/docs/dots).
+
 ## Permission modes
 
 Permission modes set how an agent may perform local actions, such as editing files, running commands, or accessing the internet. Four modes are described in the current ChatGPT and Codex guidance:
