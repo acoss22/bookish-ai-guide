@@ -7,6 +7,14 @@ description: Design and evaluate usable, accessible, visually intentional digita
 
 Apply this workflow to a new design, redesign, component, or review. Scale the depth to the task. This skill is framework-independent and can be used by designers, frontend engineers, reviewers, and general-purpose agents.
 
+## Available skills
+
+| Skill | File | Purpose |
+| --- | --- | --- |
+| `ui-design` | [SKILL.md](SKILL.md) | Usability, visual design, interaction, responsive behavior, accessibility, design systems, and design review. |
+
+Each additional skill should be maintained in a separate `SKILL.md` file with a unique `name` in its YAML frontmatter. Keep supporting materials such as references, scripts, and assets alongside that skill.
+
 ## 1. Understand the problem
 
 - Identify the intended users, context, platform, primary task, and success criteria.
