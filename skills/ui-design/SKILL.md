@@ -14,6 +14,7 @@ Apply this workflow to a new design, redesign, component, or review. Scale the d
 | `ui-design` | [skills/ui-design/SKILL.md](SKILL.md) | Usability, visual design, interaction, responsive behavior, accessibility, design systems, and design review. |
 | `code-review` | [skills/code-review/SKILL.md](../code-review/SKILL.md) | Evidence-based review of code changes for correctness, regressions, and maintainability. |
 | `testing` | [skills/testing/SKILL.md](../testing/SKILL.md) | Risk-based test planning, reliable test cases, regression checks, and evidence-based results. |
+| `accessibility` | [skills/accessibility/SKILL.md](../accessibility/SKILL.md) | Inclusive interaction and content, practical accessibility evaluation, and remediation guidance. |
 
 Each additional skill should be maintained in a separate `SKILL.md` file with a unique `name` in its YAML frontmatter. Keep supporting materials such as references, scripts, and assets alongside that skill.
 
@@ -63,7 +64,7 @@ Use concise, user-facing language. Label controls with actions or destinations; 
 
 ## 5. Design for accessibility and adaptation
 
-For web interfaces, use WCAG 2.2 Level AA as the default target unless the project requires another standard. Read [accessibility.md](references/accessibility.md) for precise tests and limitations.
+For web interfaces, use WCAG 2.2 Level AA as the default target unless the project requires another standard. Use the [Accessibility skill](../accessibility/SKILL.md) for detailed checks and limitations.
 
 - Check rendered color contrast and avoid color-only meaning.
 - Ensure keyboard access, visible focus, logical focus order, and accessible names.
