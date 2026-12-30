@@ -43,6 +43,7 @@ jobs:
           cp google-gemini.html _site/google-gemini.html
           cp microsoft-copilot.html _site/microsoft-copilot.html
           cp perplexity.html _site/perplexity.html
+          cp moonshot-ai.html _site/moonshot-ai.html
           cp site.css _site/site.css
           cp -R agents models skills _site/
           for path in examples integrations; do

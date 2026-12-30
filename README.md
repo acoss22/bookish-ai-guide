@@ -20,6 +20,7 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
   - [Google Gemini](#google-gemini)
   - [Microsoft Copilot](#microsoft-copilot)
   - [Perplexity](#perplexity)
+  - [Moonshot AI](#moonshot-ai)
 - [AI Personal Assistants](#ai-personal-assistants)
 - [Other AI providers](#other-ai-providers)
 - [Working with agents and skills](#working-with-agents-and-skills)
@@ -93,6 +94,7 @@ agent-skill-blueprints/
 ├── google-gemini.html
 ├── microsoft-copilot.html
 ├── perplexity.html
+├── moonshot-ai.html
 ├── site.css
 ├── agents/
 │   ├── cybersecurity-engineer.md
@@ -225,6 +227,12 @@ The [Microsoft Copilot page](microsoft-copilot.html) is a placeholder; product, 
 **Country of origin:** United States (USA) — Perplexity AI.
 
 The [Perplexity page](perplexity.html) is a placeholder; product, model, pricing, and integration details will be added later.
+
+### Moonshot AI
+
+**Country of origin:** China.
+
+Visit [Moonshot AI](https://www.moonshot.ai/), try [Kimi](https://www.kimi.ai/), or explore the [Kimi API platform](https://platform.kimi.ai).
 
 ## AI Personal Assistants
 
