@@ -41,6 +41,8 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 
 ## Included blueprints for AI Agents
 
+See the [Agentic AI page](agentic-ai.html) for all agent profiles and their complete role definitions.
+
 - [DevOps Engineer agent](agents/devops-engineer.md): improves CI/CD, infrastructure automation, deployment workflows, and developer platforms.
 - [Site Reliability Engineer agent](agents/site-reliability-engineer.md): focuses on production reliability, observability, service objectives, and incident readiness.
 - [Technical Writer agent](agents/technical-writer.md): creates and maintains accurate, audience-focused technical documentation.
@@ -81,6 +83,12 @@ Use only the parts that are useful; a short prompt is often enough. Review the r
 ```text
 agent-skill-blueprints/
 ├── README.md
+├── README.html
+├── agentic-ai.html
+├── site.css
+├── README.html
+├── agentic-ai.html
+├── site.css
 ├── agents/
 │   ├── cybersecurity-engineer.md
 │   ├── devops-engineer.md
@@ -116,6 +124,8 @@ agent-skill-blueprints/
 ├── models/
 │   └── openai.md
 ├── integrations/
+│   ├── copilot/
+│   │   └── README.md
 │   └── codex/
 │       └── ui-designer.toml
 └── examples/
@@ -123,7 +133,7 @@ agent-skill-blueprints/
     └── ui-design-workflow.md
 ```
 
-The Markdown agent definition is the canonical role document. The skill follows the open Agent Skills specification. The bundled Codex configuration is an adapter for its native agent format. Agent definitions do not have a single universal execution format; platform-specific configuration is deliberately separated.
+The `agents/` directory contains canonical, platform-neutral role definitions, not OpenAI-exclusive agents. Keep shared role documents there and put host-specific setup guidance or adapters under `integrations/`. The `skills/` folders follow the open Agent Skills specification. Agents can be adapted to compatible hosts, though platform-specific configuration may be required.
 
 ## Build a custom skill
 
@@ -292,6 +302,8 @@ The source layout in this repository is a distribution layout, not automatically
 Use the full Markdown role instructions as the specialist's instructions and load the skill folder through the host's supported skill mechanism. Where no skills mechanism exists, include SKILL.md in the task context and provide the relevant reference files when requested. Map agent definitions to the tool's documented format rather than assuming this YAML activates delegation everywhere.
 
 No additional tool permissions or connectors are declared. Rendering, browsing, testing, editing, and delegation depend on the host's actual capabilities and authorization.
+
+For GitHub Copilot-specific setup guidance and official documentation links, see the [Copilot integration guide](integrations/copilot/README.md): [custom agents in VS Code](https://code.visualstudio.com/docs/agent-customization/custom-agents) and [Agent Skills in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills).
 
 ## Design philosophy
 

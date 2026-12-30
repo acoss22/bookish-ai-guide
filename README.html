@@ -5,160 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A guide to reusable AI agents, skills, workflows, models, and reference templates.">
   <title>Hi, welcome to this AI guide!</title>
-  <style>
-    :root {
-      color-scheme: light;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: #1d2939;
-      background: #f3f6fb;
-      font-synthesis: none;
-      text-rendering: optimizeLegibility;
-      --accent: #5266d8;
-      --border: #e2e8f0;
-      --muted: #596579;
-    }
-
-    body {
-      margin: 0;
-      line-height: 1.7;
-      background:
-        radial-gradient(ellipse at 12% 0%, #e4eaff 0, transparent 34rem),
-        #f3f6fb;
-    }
-
-    main {
-      box-sizing: border-box;
-      max-width: 1040px;
-      margin: 3rem auto;
-      padding: clamp(1.5rem, 5vw, 4rem);
-      border: 1px solid #e8edf5;
-      border-radius: 18px;
-      background: #fff;
-      box-shadow: 0 24px 70px rgb(34 49 84 / 9%);
-    }
-
-    h1, h2, h3, h4 {
-      color: #18243a;
-      line-height: 1.25;
-      scroll-margin-top: 1.5rem;
-    }
-
-    h1 {
-      margin: 0 0 1rem;
-      font-size: clamp(2.2rem, 5vw, 3.25rem);
-      letter-spacing: -.045em;
-    }
-
-    h1::after {
-      display: block;
-      width: 4rem;
-      height: 4px;
-      margin-top: 1.1rem;
-      border-radius: 4px;
-      background: linear-gradient(90deg, var(--accent), #8b5cf6);
-      content: "";
-    }
-
-    h2 {
-      margin-top: 3rem;
-      padding-bottom: .55rem;
-      border-bottom: 1px solid var(--border);
-      font-size: 1.75rem;
-      letter-spacing: -.025em;
-    }
-
-    h3 {
-      margin-top: 2rem;
-      font-size: 1.25rem;
-    }
-
-    p, li { color: #344054; }
-    li + li { margin-top: .35rem; }
-
-    a {
-      color: #4357c5;
-      text-decoration-thickness: .08em;
-      text-underline-offset: .18em;
-    }
-
-    a:hover { color: #293d9e; }
-    a:focus-visible { outline: 3px solid #9aa8ff; outline-offset: 3px; border-radius: 2px; }
-
-    #table-of-contents + ul {
-      padding: 1.25rem 1.5rem;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: #f8faff;
-      list-style: none;
-    }
-
-    #table-of-contents + ul ul {
-      margin: .25rem 0 .4rem;
-      padding-left: 1.4rem;
-      list-style: disc;
-    }
-
-    table {
-      display: block;
-      width: 100%;
-      overflow-x: auto;
-      margin: 1.5rem 0;
-      border-collapse: collapse;
-      font-size: .94rem;
-    }
-
-    th, td {
-      padding: .7rem .8rem;
-      border: 1px solid var(--border);
-      text-align: left;
-      vertical-align: top;
-    }
-
-    th { background: #f3f5fc; color: #26345a; }
-    tbody tr:nth-child(even) { background: #fafbfe; }
-
-    code {
-      padding: .15em .35em;
-      border: 1px solid #e7eaf2;
-      border-radius: 5px;
-      background: #f5f6fa;
-      color: #34439b;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: .9em;
-    }
-
-    pre {
-      overflow-x: auto;
-      padding: 1.1rem 1.25rem;
-      border: 1px solid #26344b;
-      border-radius: 10px;
-      background: #172033;
-      color: #e8edf7;
-      line-height: 1.55;
-    }
-
-    pre code { padding: 0; border: 0; background: transparent; color: inherit; }
-
-    blockquote {
-      margin: 1.25rem 0;
-      padding: .25rem 1.1rem;
-      border-left: 4px solid #8593ed;
-      border-radius: 0 8px 8px 0;
-      background: #f6f7ff;
-      color: var(--muted);
-    }
-
-    hr { border: 0; border-top: 1px solid var(--border); }
-
-    @media (max-width: 640px) {
-      main { margin: 0; border: 0; border-radius: 0; }
-      h2 { margin-top: 2.5rem; font-size: 1.5rem; }
-      table { font-size: .88rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <main>
+    <nav class="site-tabs" aria-label="Main pages">
+      <a class="site-tab" href="index.html" aria-current="page">Guide</a>
+      <a class="site-tab" href="agentic-ai.html">Agentic AI</a>
+    </nav>
 <h1 id="hi-welcome-to-this-ai-guide">Hi, welcome to this AI guide!</h1>
 <p>This AI guide walks you through reusable AI agents, skills, workflows, model guidance, and reference templates for building specialized, reliable AI assistants.</p>
 <p>This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, Technical Writer, and Prompt Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, Operational Reliability, Prompting, and Atomic UI Components skills. The design content is intentionally independent of any framework, product, or visual style.</p>
@@ -218,6 +72,7 @@
 </tbody></table>
 <p>An agent is not merely a long skill, and a skill does not need its own agent. Agents can use several skills, and one skill can be applied by several agents. The host decides whether to load instructions into the current agent or delegate to another agent.</p>
 <h2 id="included-blueprints-for-ai-agents">Included blueprints for AI Agents</h2>
+<p>See the <a href="agentic-ai.html">Agentic AI page</a> for all agent profiles and their complete role definitions.</p>
 <ul>
 <li><a href="agents/devops-engineer.md">DevOps Engineer agent</a>: improves CI/CD, infrastructure automation, deployment workflows, and developer platforms.</li>
 <li><a href="agents/site-reliability-engineer.md">Site Reliability Engineer agent</a>: focuses on production reliability, observability, service objectives, and incident readiness.</li>
@@ -255,6 +110,12 @@
 <h2 id="repository-layout">Repository layout</h2>
 <pre><code class="language-text">agent-skill-blueprints/
 ├── README.md
+├── README.html
+├── agentic-ai.html
+├── site.css
+├── README.html
+├── agentic-ai.html
+├── site.css
 ├── agents/
 │   ├── cybersecurity-engineer.md
 │   ├── devops-engineer.md
@@ -290,13 +151,15 @@
 ├── models/
 │   └── openai.md
 ├── integrations/
+│   ├── copilot/
+│   │   └── README.md
 │   └── codex/
 │       └── ui-designer.toml
 └── examples/
     ├── AGENTS.md
     └── ui-design-workflow.md
 </code></pre>
-<p>The Markdown agent definition is the canonical role document. The skill follows the open Agent Skills specification. The bundled Codex configuration is an adapter for its native agent format. Agent definitions do not have a single universal execution format; platform-specific configuration is deliberately separated.</p>
+<p>The <code>agents/</code> directory contains canonical, platform-neutral role definitions, not OpenAI-exclusive agents. Keep shared role documents there and put host-specific setup guidance or adapters under <code>integrations/</code>. The <code>skills/</code> folders follow the open Agent Skills specification. Agents can be adapted to compatible hosts, though platform-specific configuration may be required.</p>
 <h2 id="build-a-custom-skill">Build a custom skill</h2>
 <p>A skill is a reusable workflow for a capability that may be needed by more than one agent. Start with a repeatable task and clear activation conditions; keep role, persona, and broad ownership in an agent definition instead.</p>
 <ol>
@@ -449,6 +312,7 @@ cp -R skills/ui-design &quot;$TARGET/.claude/skills/&quot;
 <p>The source layout in this repository is a distribution layout, not automatically a host&#39;s discovery directory. Copy the full skill folder, including its references. Do not overwrite existing project configuration or same-named skills without reviewing them. Run the platform-specific shell commands above from the root of this blueprint checkout and replace <code>TARGET</code> with the absolute path of your target project&#39;s root.</p>
 <p>Use the full Markdown role instructions as the specialist&#39;s instructions and load the skill folder through the host&#39;s supported skill mechanism. Where no skills mechanism exists, include SKILL.md in the task context and provide the relevant reference files when requested. Map agent definitions to the tool&#39;s documented format rather than assuming this YAML activates delegation everywhere.</p>
 <p>No additional tool permissions or connectors are declared. Rendering, browsing, testing, editing, and delegation depend on the host&#39;s actual capabilities and authorization.</p>
+<p>For GitHub Copilot-specific setup guidance and official documentation links, see the <a href="integrations/copilot/README.md">Copilot integration guide</a>: <a href="https://code.visualstudio.com/docs/agent-customization/custom-agents">custom agents in VS Code</a> and <a href="https://code.visualstudio.com/docs/agent-customization/agent-skills">Agent Skills in VS Code</a>.</p>
 <h2 id="design-philosophy">Design philosophy</h2>
 <p>Make interfaces easy to understand before making them impressive. Favor familiar, consistent behavior, clear action hierarchy, accessible contrast, visible feedback, error prevention, and meaningful originality. Use the existing design system unless a justified change is within scope. Treat validation as evidence, not a formality.</p>
 <p>When implementing UI components, prefer Atomic Design (atoms, molecules, organisms, templates, and pages) as an organization guideline. Follow the project&#39;s existing component architecture and avoid adding layers where they create unnecessary indirection.</p>
@@ -508,7 +372,7 @@ cp -R skills/ui-design &quot;$TARGET/.claude/skills/&quot;
 </tr>
 <tr>
 <td><strong>Sandbox</strong></td>
-<td>A constrained environment that limits which local files, commands, or network resources an agent can access.</td>
+<td>A constrained execution environment that limits which local files, commands, or network resources an agent can access.</td>
 </tr>
 <tr>
 <td><strong>Permission mode</strong></td>
