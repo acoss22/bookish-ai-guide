@@ -1,10 +1,15 @@
 # Hi, welcome to this AI guide!
 
+**Author** · Ana Sequeira | **Version** · 1.0.0
+
+I used AI to help write this guide and code the app in this repository.
+
 This AI guide walks you through reusable AI agents, skills, workflows, model guidance, and reference templates for building specialized, reliable AI assistants.
 
 This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, Technical Writer, and Prompt Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, Operational Reliability, Prompting, and Atomic UI Components skills. The design content is intentionally independent of any framework, product, or visual style.
 
-## Table of contents
+<details>
+<summary>Table of contents</summary>
 
 1. [What an agent and a skill do](#what-an-agent-and-a-skill-do)
 2. [AI main concepts](#ai-main-concepts)
@@ -45,6 +50,8 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 15. [Sources and inspiration](#sources-and-inspiration)
 16. [Project status](#project-status)
 17. [Glossary](#glossary)
+
+</details>
 
 ## What an agent and a skill do
 
@@ -472,7 +479,9 @@ The instructions in this repository are independently written. They are informed
 
 ## Project status
 
-Initial blueprint. The example prompts are provided for evaluation, not as evidence of tested model behavior. Test in your intended platforms and projects before relying on output in production. Review changes in actual rendered interfaces and user flows.
+Version 1.0.0 is the first release of the Bookish AI Guide.
+
+The example prompts are provided for evaluation, not as evidence of tested model behavior. Test in your intended platforms and projects before relying on output in production. Review changes in actual rendered interfaces and user flows.
 
 Before publishing, choose a license for the repository (MIT or Apache-2.0 are common options for reusable templates), add a LICENSE file, and confirm any included third-party resources are permitted for redistribution. No third-party assets or copied skill text are included.
 
