@@ -44,6 +44,9 @@ jobs:
           cp microsoft-copilot.html _site/microsoft-copilot.html
           cp perplexity.html _site/perplexity.html
           cp moonshot-ai.html _site/moonshot-ai.html
+          cp kimi.html _site/kimi.html
+          cp mistral-ai.html _site/mistral-ai.html
+          cp grok.html _site/grok.html
           cp site.css _site/site.css
           cp -R agents models skills _site/
           for path in examples integrations; do

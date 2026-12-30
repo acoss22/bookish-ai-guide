@@ -21,6 +21,10 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
   - [Microsoft Copilot](#microsoft-copilot)
   - [Perplexity](#perplexity)
   - [Moonshot AI](#moonshot-ai)
+  - [Kimi](#kimi)
+  - [Mistral AI](#mistral-ai)
+  - [Grok](#grok)
+- [Cloud AI companies](#cloud-ai-companies)
 - [AI Personal Assistants](#ai-personal-assistants)
 - [Other AI providers](#other-ai-providers)
 - [Working with agents and skills](#working-with-agents-and-skills)
@@ -95,6 +99,9 @@ agent-skill-blueprints/
 ├── microsoft-copilot.html
 ├── perplexity.html
 ├── moonshot-ai.html
+├── kimi.html
+├── mistral-ai.html
+├── grok.html
 ├── site.css
 ├── .github/
 │   ├── skills/
@@ -243,13 +250,38 @@ The [Perplexity page](perplexity.html) is a placeholder; product, model, pricing
 
 Visit [Moonshot AI](https://www.moonshot.ai/), try [Kimi](https://www.kimi.ai/), or explore the [Kimi API platform](https://platform.kimi.ai).
 
+### Kimi
+
+**Organization:** Moonshot AI. **Country of origin:** China.
+
+Kimi is an AI assistant and model family developed by Moonshot AI, not a separate company. See the [Kimi guide](kimi.html), [Kimi assistant](https://www.kimi.ai/), and [Kimi API platform](https://platform.kimi.ai/).
+
+### Mistral AI
+
+**Country of origin:** France.
+
+Mistral AI develops AI models, developer services, and assistant products including [Le Chat](https://chat.mistral.ai/). Visit the [Mistral AI guide](mistral-ai.html), [official site](https://mistral.ai/), or [documentation](https://docs.mistral.ai/).
+
+### Grok
+
+**Organization:** xAI. **Country of origin:** United States.
+
+Grok is an AI assistant and model family from xAI. See the [Grok guide](grok.html), [xAI](https://x.ai/), and [Grok](https://grok.com/).
+
+## Cloud AI companies
+
+Cloud platforms that provide hosted AI models and services:
+
+- [AWS Bedrock (Amazon Bedrock)](https://aws.amazon.com/bedrock/)
+
 ## AI Personal Assistants
 
 This section lists personal-assistant products separately from the provider guides:
 
 - Muse
-- Grok bot
+- [Grok bot (xAI)](grok.html)
 - [ChatGPT Dot](openai.html#chatgpt-dots)
+- [Siri AI (Apple)](https://www.apple.com/apple-intelligence/)
 
 ## Other AI providers
 
