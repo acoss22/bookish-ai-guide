@@ -24,6 +24,7 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
   - [Europe](#europe)
     - [Mistral AI](#mistral-ai)
     - [Proton Lumo](#proton-lumo)
+    - [Euria](#euria)
   - [Asia](#asia)
     - [DeepSeek](#deepseek)
     - [Moonshot AI](#moonshot-ai)
@@ -107,6 +108,7 @@ agent-skill-blueprints/
 ├── mistral-ai.html
 ├── grok.html
 ├── lumo.html
+├── euria.html
 ├── site.css
 ├── .github/
 │   ├── skills/
@@ -265,6 +267,12 @@ Mistral AI develops AI models, developer services, and assistant products includ
 
 Lumo is Proton's confidential AI chat assistant. See the [Lumo guide](lumo.html) or [official Lumo page](https://proton.me/lumo).
 
+#### Euria
+
+**Organization:** Infomaniak. **Country of origin:** Switzerland. **Continent:** Europe.
+
+Euria is Infomaniak's sovereign AI assistant. Infomaniak highlights privacy and says Euria's energy is used to heat homes. See the [Euria guide](euria.html) or [official Euria page](https://euria.infomaniak.com/).
+
 ### Asia
 
 #### DeepSeek
@@ -299,6 +307,7 @@ This section lists personal-assistant products separately from the provider guid
 - [Grok bot (xAI)](grok.html)
 - [ChatGPT Dot](openai.html#chatgpt-dots)
 - [Lumo (Proton)](lumo.html)
+- [Euria (Infomaniak)](euria.html)
 - [Siri AI (Apple)](https://www.apple.com/apple-intelligence/)
 
 ## Other AI providers
