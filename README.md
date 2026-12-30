@@ -6,7 +6,6 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 
 ## Table of contents
 
-- [Glossary](#glossary)
 - [What an agent and a skill do](#what-an-agent-and-a-skill-do)
 - [Included blueprints for AI Agents](#included-blueprints-for-ai-agents)
 - [Prompting](#prompting)
@@ -42,6 +41,7 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 - [Design philosophy](#design-philosophy)
 - [Sources and inspiration](#sources-and-inspiration)
 - [Project status](#project-status)
+- [Glossary](#glossary)
 
 ## What an agent and a skill do
 
