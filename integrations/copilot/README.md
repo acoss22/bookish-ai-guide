@@ -4,7 +4,9 @@ The role definitions in [`agents/`](../../agents/) are platform-neutral blueprin
 
 For example, VS Code workspace custom agents use `.agent.md` files in `.github/agents/`. The source definitions here are Markdown role documents; check the custom-agent file reference for supported frontmatter and capabilities before adapting one.
 
-The skills in [`skills/`](../../skills/) follow the open Agent Skills format. Copilot supports Agent Skills in supported experiences, but discovery locations and optional features can vary by host. Check the current documentation before installing a skill.
+The skills in [`skills/`](../../skills/) follow the open Agent Skills format. The portable UI Design skill is also available as a Copilot-ready project skill in [`.github/skills/ui-design/`](https://github.com/acoss22/bookish-ai-guide/tree/main/.github/skills/ui-design), including its reference files. The portable source remains in [`skills/ui-design/`](../../skills/ui-design/); keep the two copies in sync when changing the shared workflow.
+
+In VS Code, open a fresh Copilot Chat in this repository and invoke `/ui-design`, or let Copilot select it when relevant. You can check the available skills or slash-command menu to confirm discovery; discovery does not guarantee automatic selection for every prompt. Locations and optional features can vary by Copilot host and version, so consult the current documentation.
 
 ## Official documentation
 

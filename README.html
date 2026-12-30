@@ -84,7 +84,7 @@
 <li><a href="agents/fullstack-software-engineer.md">Full-Stack Software Engineer agent</a>: implements, debugs, reviews, and extends web applications across the stack.</li>
 <li><a href="agents/cybersecurity-engineer.md">Cybersecurity Engineer agent</a>: provides defensive security review, threat modeling, and remediation within authorized scope.</li>
 <li><a href="agents/qa-engineer.md">QA Engineer agent</a>: plans and validates tests, improves regression coverage, and reports evidence-based defects.</li>
-<li><a href="skills/ui-design/SKILL.md">UI Design skill</a>: supplies the repeatable workflow for usability, visual design, interaction, responsive behavior, accessibility, design systems, and review.</li>
+<li><a href="skills/ui-design/SKILL.md">UI Design skill</a>: supplies the repeatable workflow for usability, visual design, interaction, responsive behavior, accessibility, design systems, and review. GitHub Copilot&#39;s <a href="https://github.com/acoss22/bookish-ai-guide/tree/main/.github/skills/ui-design">project-ready copy</a> is available in <code>.github/skills/ui-design/</code>.</li>
 <li><a href="skills/code-review/SKILL.md">Code Review skill</a>: provides an evidence-based workflow for reviewing code changes for correctness, regressions, and maintainability.</li>
 <li><a href="skills/testing/SKILL.md">Testing skill</a>: provides risk-based guidance for test strategy, meaningful test cases, reliable automation, and reporting results.</li>
 <li><a href="skills/accessibility/SKILL.md">Accessibility skill</a>: provides practical guidance for inclusive design, WCAG evaluation, and accessible remediation.</li>
@@ -123,6 +123,15 @@
 ├── perplexity.html
 ├── moonshot-ai.html
 ├── site.css
+├── .github/
+│   ├── skills/
+│   │   └── ui-design/
+│   │       ├── SKILL.md
+│   │       └── references/
+│   │           ├── accessibility.md
+│   │           └── review-checklist.md
+│   └── workflows/
+│       └── pages.yml
 ├── agents/
 │   ├── cybersecurity-engineer.md
 │   ├── devops-engineer.md
@@ -166,7 +175,7 @@
     ├── AGENTS.md
     └── ui-design-workflow.md
 </code></pre>
-<p>The <code>agents/</code> directory contains canonical, platform-neutral role definitions, not OpenAI-exclusive agents. Keep shared role documents there and put host-specific setup guidance or adapters under <code>integrations/</code>. The <code>skills/</code> folders follow the open Agent Skills specification. Agents can be adapted to compatible hosts, though platform-specific configuration may be required.</p>
+<p>The <code>agents/</code> directory contains canonical, platform-neutral role definitions, not OpenAI-exclusive agents. Keep shared role documents there and put host-specific setup guidance or adapters under <code>integrations/</code>. The <code>skills/</code> folders follow the open Agent Skills specification. The Copilot-ready UI Design skill copy is in <code>.github/skills/ui-design/</code>. Agents can be adapted to compatible hosts, though platform-specific configuration may be required.</p>
 <h2 id="build-a-custom-skill">Build a custom skill</h2>
 <p>A skill is a reusable workflow for a capability that may be needed by more than one agent. Start with a repeatable task and clear activation conditions; keep role, persona, and broad ownership in an agent definition instead.</p>
 <ol>

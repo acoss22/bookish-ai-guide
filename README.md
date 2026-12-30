@@ -53,7 +53,7 @@ See the [Skills page](skills.html) for the full reusable skill guides and their 
 - [Full-Stack Software Engineer agent](agents/fullstack-software-engineer.md): implements, debugs, reviews, and extends web applications across the stack.
 - [Cybersecurity Engineer agent](agents/cybersecurity-engineer.md): provides defensive security review, threat modeling, and remediation within authorized scope.
 - [QA Engineer agent](agents/qa-engineer.md): plans and validates tests, improves regression coverage, and reports evidence-based defects.
-- [UI Design skill](skills/ui-design/SKILL.md): supplies the repeatable workflow for usability, visual design, interaction, responsive behavior, accessibility, design systems, and review.
+- [UI Design skill](skills/ui-design/SKILL.md): supplies the repeatable workflow for usability, visual design, interaction, responsive behavior, accessibility, design systems, and review. GitHub Copilot's project-ready copy is in [`.github/skills/ui-design/`](https://github.com/acoss22/bookish-ai-guide/tree/main/.github/skills/ui-design).
 - [Code Review skill](skills/code-review/SKILL.md): provides an evidence-based workflow for reviewing code changes for correctness, regressions, and maintainability.
 - [Testing skill](skills/testing/SKILL.md): provides risk-based guidance for test strategy, meaningful test cases, reliable automation, and reporting results.
 - [Accessibility skill](skills/accessibility/SKILL.md): provides practical guidance for inclusive design, WCAG evaluation, and accessible remediation.
@@ -96,6 +96,15 @@ agent-skill-blueprints/
 ├── perplexity.html
 ├── moonshot-ai.html
 ├── site.css
+├── .github/
+│   ├── skills/
+│   │   └── ui-design/
+│   │       ├── SKILL.md
+│   │       └── references/
+│   │           ├── accessibility.md
+│   │           └── review-checklist.md
+│   └── workflows/
+│       └── pages.yml
 ├── agents/
 │   ├── cybersecurity-engineer.md
 │   ├── devops-engineer.md
