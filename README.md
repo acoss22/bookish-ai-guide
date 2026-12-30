@@ -14,16 +14,20 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 - [Build a custom skill](#build-a-custom-skill)
 - [Workflows](#workflows)
 - [AI companies](#ai-companies)
-  - [OpenAI](#openai)
-  - [Anthropic](#anthropic)
-  - [DeepSeek](#deepseek)
-  - [Google Gemini](#google-gemini)
-  - [Microsoft Copilot](#microsoft-copilot)
-  - [Perplexity](#perplexity)
-  - [Moonshot AI](#moonshot-ai)
-  - [Kimi](#kimi)
-  - [Mistral AI](#mistral-ai)
-  - [Grok](#grok)
+  - [North America](#north-america)
+    - [OpenAI](#openai)
+    - [Anthropic](#anthropic)
+    - [Google Gemini](#google-gemini)
+    - [Microsoft Copilot](#microsoft-copilot)
+    - [Perplexity](#perplexity)
+    - [Grok](#grok)
+  - [Europe](#europe)
+    - [Mistral AI](#mistral-ai)
+    - [Proton Lumo](#proton-lumo)
+  - [Asia](#asia)
+    - [DeepSeek](#deepseek)
+    - [Moonshot AI](#moonshot-ai)
+    - [Kimi](#kimi)
 - [Cloud AI companies](#cloud-ai-companies)
 - [AI Personal Assistants](#ai-personal-assistants)
 - [Other AI providers](#other-ai-providers)
@@ -102,6 +106,7 @@ agent-skill-blueprints/
 ├── kimi.html
 ├── mistral-ai.html
 ├── grok.html
+├── lumo.html
 ├── site.css
 ├── .github/
 │   ├── skills/
@@ -208,71 +213,83 @@ Where a platform supports plugins, these blueprints can also be extended with to
 
 Browse provider-specific notes using the tabs on the [AI Companies page](ai-companies.html).
 
-### OpenAI
+### North America
 
-**Country of origin:** United States (USA).
+#### OpenAI
+
+**Country of origin:** United States (USA). **Continent:** North America.
 
 Explore the dedicated [OpenAI guide](openai.html) for ChatGPT, Codex, model guidance, permissions, and pricing, with links to official documentation.
 
-### Anthropic
+#### Anthropic
 
-**Country of origin:** United States (USA).
+**Country of origin:** United States (USA). **Continent:** North America.
 
 Explore the dedicated [Anthropic / Claude guide](anthropic.html) for Claude Code, model choices, API pricing, and official documentation.
 
-### DeepSeek
+#### Google Gemini
 
-**Country of origin:** China.
-
-The [DeepSeek page](deepseek.html) is reserved for provider information; product, model, pricing, and integration details will be added later.
-
-### Google Gemini
-
-**Country of origin:** United States (USA) — Google.
+**Country of origin:** United States (USA) — Google. **Continent:** North America.
 
 The [Google Gemini page](google-gemini.html) is a placeholder; product, model, pricing, and integration details will be added later.
 
-### Microsoft Copilot
+#### Microsoft Copilot
 
-**Country of origin:** United States (USA) — Microsoft.
+**Country of origin:** United States (USA) — Microsoft. **Continent:** North America.
 
 The [Microsoft Copilot page](microsoft-copilot.html) is a placeholder; product, model, pricing, and integration details will be added later.
 
-### Perplexity
+#### Perplexity
 
-**Country of origin:** United States (USA) — Perplexity AI.
+**Country of origin:** United States (USA) — Perplexity AI. **Continent:** North America.
 
 The [Perplexity page](perplexity.html) is a placeholder; product, model, pricing, and integration details will be added later.
 
-### Moonshot AI
+#### Grok
 
-**Country of origin:** China.
+**Organization:** xAI. **Country of origin:** United States. **Continent:** North America.
 
-Visit [Moonshot AI](https://www.moonshot.ai/), try [Kimi](https://www.kimi.ai/), or explore the [Kimi API platform](https://platform.kimi.ai).
+Grok is an AI assistant and model family from xAI. See the [Grok guide](grok.html), [xAI](https://x.ai/), and [Grok](https://grok.com/).
 
-### Kimi
+### Europe
 
-**Organization:** Moonshot AI. **Country of origin:** China.
+#### Mistral AI
 
-Kimi is an AI assistant and model family developed by Moonshot AI, not a separate company. See the [Kimi guide](kimi.html), [Kimi assistant](https://www.kimi.ai/), and [Kimi API platform](https://platform.kimi.ai/).
-
-### Mistral AI
-
-**Country of origin:** France.
+**Country of origin:** France. **Continent:** Europe.
 
 Mistral AI develops AI models, developer services, and assistant products including [Le Chat](https://chat.mistral.ai/). Visit the [Mistral AI guide](mistral-ai.html), [official site](https://mistral.ai/), or [documentation](https://docs.mistral.ai/).
 
-### Grok
+#### Proton Lumo
 
-**Organization:** xAI. **Country of origin:** United States.
+**Organization:** Proton. **Country of origin:** Switzerland. **Continent:** Europe.
 
-Grok is an AI assistant and model family from xAI. See the [Grok guide](grok.html), [xAI](https://x.ai/), and [Grok](https://grok.com/).
+Lumo is Proton's confidential AI chat assistant. See the [Lumo guide](lumo.html) or [official Lumo page](https://proton.me/lumo).
+
+### Asia
+
+#### DeepSeek
+
+**Country of origin:** China. **Continent:** Asia.
+
+The [DeepSeek page](deepseek.html) is reserved for provider information; product, model, pricing, and integration details will be added later.
+
+#### Moonshot AI
+
+**Country of origin:** China. **Continent:** Asia.
+
+Visit [Moonshot AI](https://www.moonshot.ai/), try [Kimi](https://www.kimi.ai/), or explore the [Kimi API platform](https://platform.kimi.ai).
+
+#### Kimi
+
+**Organization:** Moonshot AI. **Country of origin:** China. **Continent:** Asia.
+
+Kimi is an AI assistant and model family developed by Moonshot AI, not a separate company. See the [Kimi guide](kimi.html), [Kimi assistant](https://www.kimi.ai/), and [Kimi API platform](https://platform.kimi.ai/).
 
 ## Cloud AI companies
 
 Cloud platforms that provide hosted AI models and services:
 
-- [AWS Bedrock (Amazon Bedrock)](https://aws.amazon.com/bedrock/)
+- [AWS Bedrock (Amazon Bedrock)](https://aws.amazon.com/bedrock/) — United States, North America
 
 ## AI Personal Assistants
 
@@ -281,6 +298,7 @@ This section lists personal-assistant products separately from the provider guid
 - Muse
 - [Grok bot (xAI)](grok.html)
 - [ChatGPT Dot](openai.html#chatgpt-dots)
+- [Lumo (Proton)](lumo.html)
 - [Siri AI (Apple)](https://www.apple.com/apple-intelligence/)
 
 ## Other AI providers
