@@ -150,6 +150,7 @@
 
 .site-tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: .3rem;
   margin: -.5rem 0 2.5rem;
   border-bottom: 1px solid var(--border);

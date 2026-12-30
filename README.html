@@ -13,6 +13,8 @@
       <a class="site-tab" href="index.html" aria-current="page">Guide</a>
       <a class="site-tab" href="agentic-ai.html">Agentic AI</a>
       <a class="site-tab" href="skills.html">Skills</a>
+      <a class="site-tab" href="openai.html">OpenAI</a>
+      <a class="site-tab" href="anthropic.html">Anthropic</a>
     </nav>
 <h1 id="hi-welcome-to-this-ai-guide">Hi, welcome to this AI guide!</h1>
 <p>This AI guide walks you through reusable AI agents, skills, workflows, model guidance, and reference templates for building specialized, reliable AI assistants.</p>
@@ -26,19 +28,8 @@
 <li><a href="#repository-layout">Repository layout</a></li>
 <li><a href="#build-a-custom-skill">Build a custom skill</a></li>
 <li><a href="#workflows">Workflows</a></li>
-<li><a href="#openai">OpenAI</a><ul>
-<li><a href="#chatgpt-dots">ChatGPT Dots</a></li>
-<li><a href="#chatgpt-plan-pricing">ChatGPT plan pricing</a></li>
-<li><a href="#permission-modes">Permission modes</a></li>
-<li><a href="#what-is-a-sandbox">What is a sandbox?</a></li>
-<li><a href="#openai-codex">OpenAI Codex</a></li>
-</ul>
-</li>
-<li><a href="#anthropic">Anthropic</a><ul>
-<li><a href="#claude-code">Claude Code</a></li>
-<li><a href="#claude-models-and-api-pricing">Claude models and API pricing</a></li>
-</ul>
-</li>
+<li><a href="#openai">OpenAI</a></li>
+<li><a href="#anthropic">Anthropic</a></li>
 <li><a href="#other-ai-providers">Other AI providers</a></li>
 <li><a href="#working-with-agents-and-skills">Working with agents and skills</a></li>
 <li><a href="#other-tools-or-manual-use">Other tools or manual use</a></li>
@@ -114,9 +105,9 @@
 ├── README.md
 ├── README.html
 ├── agentic-ai.html
-├── site.css
-├── README.html
-├── agentic-ai.html
+├── skills.html
+├── openai.html
+├── anthropic.html
 ├── site.css
 ├── agents/
 │   ├── cybersecurity-engineer.md
@@ -201,87 +192,10 @@ description: Help with [capability]. Use when [specific task or trigger].
 <p>Where a platform supports plugins, these blueprints can also be extended with tool or service integrations. Keep plugin permissions scoped and make consequential external actions explicit.</p>
 <h2 id="openai">OpenAI</h2>
 <p><strong>Country of origin:</strong> United States (USA).</p>
-<h3 id="chatgpt-dots">ChatGPT Dots</h3>
-<p>A <strong>Dot</strong> is ChatGPT&#39;s always-on agent for ongoing work across tools and projects. It can keep working between conversations and ask you for input when a decision needs you. Unlike the portable agent definitions in this repository, a Dot is a ChatGPT product feature with its own cloud computer and browser; availability and connected capabilities depend on your account and settings. Give it clear scope and review its results. See <a href="https://learn.chatgpt.com/docs/dots">OpenAI&#39;s Dots guide</a>.</p>
-<h3 id="chatgpt-plan-pricing">ChatGPT plan pricing</h3>
-<p>ChatGPT offers free and paid individual plans, plus plans for organizations. Prices, features, usage limits, and availability can vary by country, currency, billing platform, and workspace. Compare current options on <a href="https://chatgpt.com/pricing/">OpenAI&#39;s pricing page</a>. ChatGPT subscriptions do not generally include API usage, which is billed separately.</p>
-<p><em>Pricing information last checked: December 29, 2026.</em></p>
-<h3 id="permission-modes">Permission modes</h3>
-<p>Permission modes set how an agent may perform local actions, such as editing files, running commands, or accessing the internet. Four modes are described in the current ChatGPT and Codex guidance:</p>
-<ul>
-<li><strong>Ask for approval:</strong> Pause for your approval for actions such as editing files outside the workspace or using the internet. Choose this when you want to review those requests yourself.</li>
-<li><strong>Approve for me:</strong> Send eligible approval requests to automatic review. It uses the same workspace-write sandbox as Ask for approval; it is not unrestricted access.</li>
-<li><strong>Full access:</strong> Allow unrestricted access to the internet and files on the computer. This has the broadest impact; use only when you intentionally accept that level of access.</li>
-<li><strong>Custom (<code>config.toml</code>):</strong> Use sandbox and approval rules defined in a custom configuration.</li>
-</ul>
-<p>The <strong>sandbox</strong> sets which files and network resources the agent can access; <strong>approvals</strong> set when it pauses or routes a request for automatic review. These are separate controls. Available modes can vary by client, environment, configuration, and organization policy, so check the active settings before starting consequential work. Prefer the least permissive mode that supports the task.</p>
-<p>See <a href="https://learn.chatgpt.com/docs/permission-modes">OpenAI&#39;s permission modes guide</a> for current behavior and setup details.</p>
-<h3 id="what-is-a-sandbox">What is a sandbox?</h3>
-<p>A sandbox is a constrained environment for an agent&#39;s local actions. It defines what files, commands, and network resources the agent can access; tools it launches, such as Git or test runners, inherit those limits. If an action goes beyond the sandbox, the approval policy determines whether it pauses for review. A sandbox limits access, but does not guarantee that an action or result is correct. See <a href="https://learn.chatgpt.com/docs/sandboxing">OpenAI&#39;s sandbox guide</a>.</p>
-<h3 id="openai-codex">OpenAI Codex</h3>
-<pre><code class="language-bash">TARGET=/absolute/path/to/your/project
-mkdir -p &quot;$TARGET/.codex/agents&quot; &quot;$TARGET/.agents/skills&quot;
-cp integrations/codex/ui-designer.toml &quot;$TARGET/.codex/agents/ui-designer.toml&quot;
-cp -R skills/ui-design &quot;$TARGET/.agents/skills/&quot;
-</code></pre>
-<p>The <a href="integrations/codex/ui-designer.toml">Codex agent adapter</a> contains the same role instructions in TOML. Ask Codex to delegate to the ui-designer agent and apply the ui-design skill, or explicitly invoke <code>$ui-design</code> without delegation. If useful, merge the relevant parts of the example AGENTS.md into the target project&#39;s existing AGENTS.md.</p>
-<p>When editing the canonical agent Markdown, update the adapter&#39;s name, description, and developer_instructions to match.</p>
+<p>Explore the dedicated <a href="openai.html">OpenAI guide</a> for ChatGPT, Codex, model guidance, permissions, and pricing, with links to official documentation.</p>
 <h2 id="anthropic">Anthropic</h2>
 <p><strong>Country of origin:</strong> United States (USA).</p>
-<h3 id="claude-code">Claude Code</h3>
-<pre><code class="language-bash">TARGET=/absolute/path/to/your/project
-mkdir -p &quot;$TARGET/.claude/agents&quot; &quot;$TARGET/.claude/skills&quot;
-cp agents/ui-designer.md &quot;$TARGET/.claude/agents/ui-designer.md&quot;
-cp -R skills/ui-design &quot;$TARGET/.claude/skills/&quot;
-</code></pre>
-<p>Open the copied agent definition. To preload the skill automatically when this subagent starts, add the following field inside its YAML frontmatter, after the description:</p>
-<pre><code class="language-yaml">skills:
-  - ui-design
-</code></pre>
-<p>Start Claude Code in the target project and ask it to use the ui-designer agent. The installed skill may also be invoked directly with <code>/ui-design</code> or selected by the host based on the request. The preload field is Claude-specific, not part of the portable skill format.</p>
-<h3 id="claude-models-and-api-pricing">Claude models and API pricing</h3>
-<p>Anthropic currently recommends <strong>Claude Opus 5.6</strong> as a starting point for most workloads. Choose <strong>Claude Fable 5.2</strong> for demanding reasoning and long-horizon agentic work, especially if evaluations on Opus at higher effort still fall short. <strong>Sonnet 5.6</strong> balances speed and intelligence; <strong>Haiku 5.5</strong> is aimed at high-volume, latency-sensitive tasks.</p>
-<table>
-<thead>
-<tr>
-<th>Model</th>
-<th>API model ID</th>
-<th>Typical use</th>
-<th align="right">Input price / MTok</th>
-<th align="right">Output price / MTok</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><a href="https://platform.claude.com/docs/en/models/fable-5-2/overview">Claude Fable 5.2</a></td>
-<td><code>claude-fable-5-2</code></td>
-<td>Demanding reasoning and long-horizon agentic work</td>
-<td align="right">$8</td>
-<td align="right">$40</td>
-</tr>
-<tr>
-<td><a href="https://platform.claude.com/docs/en/models/opus-5-6/overview">Claude Opus 5.6</a></td>
-<td><code>claude-opus-5-6</code></td>
-<td>Long-running agentic coding and knowledge work</td>
-<td align="right">$4</td>
-<td align="right">$20</td>
-</tr>
-<tr>
-<td><a href="https://platform.claude.com/docs/en/models/sonnet-5-6/overview">Claude Sonnet 5.6</a></td>
-<td><code>claude-sonnet-5-6</code></td>
-<td>Everyday tasks; balance of speed and intelligence</td>
-<td align="right">$2</td>
-<td align="right">$10</td>
-</tr>
-<tr>
-<td><a href="https://platform.claude.com/docs/en/models/haiku-5-5/overview">Claude Haiku 5.5</a></td>
-<td><code>claude-haiku-5-5</code></td>
-<td>High-volume, latency-sensitive tasks</td>
-<td align="right">$0.10 up to 100K input tokens; $0.50 above 100K</td>
-<td align="right">$0.50 up to 100K input tokens; $2.50 above 100K</td>
-</tr>
-</tbody></table>
-<p>Prices are in USD per million tokens (MTok) for the Anthropic API&#39;s base input and output rates. All four models support text and image input, text output, multilingual capabilities, and tool use; each has a 1M-token context window and up to 128K output tokens. Prompt caching, batch processing, long-context requests, and third-party cloud platforms may have different pricing. Check the <a href="https://platform.claude.com/docs/en/about-claude/pricing">official pricing page</a> and <a href="https://platform.claude.com/docs/en/models/overview">model comparison</a> before choosing a model. Organizations using zero data retention should also review the <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#model-specific-data-retention-requirements">model-specific data retention requirements</a> for Opus 5.6 and Fable 5.2.</p>
-<p><em>Model and pricing information checked December 30, 2026.</em></p>
+<p>Explore the dedicated <a href="anthropic.html">Anthropic / Claude guide</a> for Claude Code, model choices, API pricing, and official documentation.</p>
 <h2 id="other-ai-providers">Other AI providers</h2>
 <p>Add a subsection here for each additional AI provider, adapting the topics to its products and tools.</p>
 <h3 id="provider-name">Provider name</h3>

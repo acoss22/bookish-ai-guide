@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Claude Code, Claude models, and Anthropic API pricing in the Bookish AI Guide.">
+  <title>Anthropic | Bookish AI Guide</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <main>
+    <nav class="site-tabs" aria-label="Main pages">
+      <a class="site-tab" href="index.html">Guide</a>
+      <a class="site-tab" href="agentic-ai.html">Agentic AI</a>
+      <a class="site-tab" href="skills.html">Skills</a>
+      <a class="site-tab" href="openai.html">OpenAI</a>
+      <a class="site-tab" href="anthropic.html" aria-current="page">Anthropic</a>
+    </nav>
+    <h1>Anthropic / Claude</h1>
+    <p><strong>Country of origin:</strong> United States (USA).</p>
+    <p>This page brings together Claude Code setup notes, model guidance, and Anthropic API pricing. Model availability and prices may change; verify them against Anthropic's official documentation before use.</p>
+
+    <h2 id="claude-code">Claude Code</h2>
+    <pre><code class="language-bash">TARGET=/absolute/path/to/your/project
+mkdir -p "$TARGET/.claude/agents" "$TARGET/.claude/skills"
+cp agents/ui-designer.md "$TARGET/.claude/agents/ui-designer.md"
+cp -R skills/ui-design "$TARGET/.claude/skills/"</code></pre>
+    <p>Open the copied agent definition. To preload the skill automatically when this subagent starts, add the following field inside its YAML frontmatter, after the description:</p>
+    <pre><code class="language-yaml">skills:
+  - ui-design</code></pre>
+    <p>Start Claude Code in the target project and ask it to use the ui-designer agent. The installed skill may also be invoked directly with <code>/ui-design</code> or selected by the host based on the request. The preload field is Claude-specific, not part of the portable skill format.</p>
+    <p>Read the official <a href="https://docs.anthropic.com/en/docs/claude-code/overview">Claude Code documentation</a> for current installation and configuration guidance.</p>
+
+    <h2 id="claude-models-and-api-pricing">Claude models and API pricing</h2>
+    <p>Anthropic currently recommends <strong>Claude Opus 5.6</strong> as a starting point for most workloads. Choose <strong>Claude Fable 5.2</strong> for demanding reasoning and long-horizon agentic work, especially if evaluations on Opus at higher effort still fall short. <strong>Sonnet 5.6</strong> balances speed and intelligence; <strong>Haiku 5.5</strong> is aimed at high-volume, latency-sensitive tasks.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>API model ID</th>
+          <th>Typical use</th>
+          <th>Input price / MTok</th>
+          <th>Output price / MTok</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://platform.claude.com/docs/en/models/fable-5-2/overview">Claude Fable 5.2</a></td>
+          <td><code>claude-fable-5-2</code></td>
+          <td>Demanding reasoning and long-horizon agentic work</td>
+          <td>$8</td>
+          <td>$40</td>
+        </tr>
+        <tr>
+          <td><a href="https://platform.claude.com/docs/en/models/opus-5-6/overview">Claude Opus 5.6</a></td>
+          <td><code>claude-opus-5-6</code></td>
+          <td>Long-running agentic coding and knowledge work</td>
+          <td>$4</td>
+          <td>$20</td>
+        </tr>
+        <tr>
+          <td><a href="https://platform.claude.com/docs/en/models/sonnet-5-6/overview">Claude Sonnet 5.6</a></td>
+          <td><code>claude-sonnet-5-6</code></td>
+          <td>Everyday tasks; balance of speed and intelligence</td>
+          <td>$2</td>
+          <td>$10</td>
+        </tr>
+        <tr>
+          <td><a href="https://platform.claude.com/docs/en/models/haiku-5-5/overview">Claude Haiku 5.5</a></td>
+          <td><code>claude-haiku-5-5</code></td>
+          <td>High-volume, latency-sensitive tasks</td>
+          <td>$0.10 up to 100K input tokens; $0.50 above 100K</td>
+          <td>$0.50 up to 100K input tokens; $2.50 above 100K</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Prices are in USD per million tokens (MTok) for the Anthropic API's base input and output rates. All four models support text and image input, text output, multilingual capabilities, and tool use; each has a 1M-token context window and up to 128K output tokens. Prompt caching, batch processing, long-context requests, and third-party cloud platforms may have different pricing. Check the <a href="https://platform.claude.com/docs/en/about-claude/pricing">official pricing page</a> and <a href="https://platform.claude.com/docs/en/models/overview">model comparison</a> before choosing a model. Organizations using zero data retention should also review the <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#model-specific-data-retention-requirements">model-specific data retention requirements</a> for Opus 5.6 and Fable 5.2.</p>
+    <p><em>Model and pricing information checked December 30, 2026.</em></p>
+  </main>
+</body>
+</html>

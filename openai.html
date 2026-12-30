@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OpenAI products, models, pricing, permissions, and agent setup in the Bookish AI Guide.">
+  <title>OpenAI | Bookish AI Guide</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <main>
+    <nav class="site-tabs" aria-label="Main pages">
+      <a class="site-tab" href="index.html">Guide</a>
+      <a class="site-tab" href="agentic-ai.html">Agentic AI</a>
+      <a class="site-tab" href="skills.html">Skills</a>
+      <a class="site-tab" href="openai.html" aria-current="page">OpenAI</a>
+      <a class="site-tab" href="anthropic.html">Anthropic</a>
+    </nav>
+    <h1>OpenAI</h1>
+    <p><strong>Country of origin:</strong> United States (USA).</p>
+    <p>This page brings together OpenAI and ChatGPT product notes, model guidance, pricing references, and setup instructions. Features, availability, and terms can change; consult the official links for current details.</p>
+
+    <h2 id="chatgpt-dots">ChatGPT Dots</h2>
+    <p>A <strong>Dot</strong> is ChatGPT's always-on agent for ongoing work across tools and projects. It can keep working between conversations and ask you for input when a decision needs you. Unlike the portable agent definitions in this repository, a Dot is a ChatGPT product feature with its own cloud computer and browser; availability and connected capabilities depend on your account and settings. Give it clear scope and review its results. See <a href="https://learn.chatgpt.com/docs/dots">OpenAI's Dots guide</a>.</p>
+
+    <h2 id="chatgpt-plan-pricing">ChatGPT plan pricing</h2>
+    <p>ChatGPT offers free and paid individual plans, plus plans for organizations. Prices, features, usage limits, and availability can vary by country, currency, billing platform, and workspace. Compare current options on <a href="https://chatgpt.com/pricing/">OpenAI's pricing page</a>. ChatGPT subscriptions do not generally include API usage, which is billed separately.</p>
+    <p><em>Pricing information last checked: December 29, 2026.</em></p>
+
+    <h2 id="openai-models">OpenAI model guidance</h2>
+    <p>See the <a href="models/openai.md">OpenAI model guide</a> for task-based selection notes and the current official model documentation link. Availability and settings can vary by plan, client, and rollout.</p>
+
+    <h2 id="permission-modes">Permission modes</h2>
+    <p>Permission modes set how an agent may perform local actions, such as editing files, running commands, or accessing the internet. Four modes are described in the current ChatGPT and Codex guidance:</p>
+    <ul>
+      <li><strong>Ask for approval:</strong> Pause for your approval for actions such as editing files outside the workspace or using the internet. Choose this when you want to review those requests yourself.</li>
+      <li><strong>Approve for me:</strong> Send eligible approval requests to automatic review. It uses the same workspace-write sandbox as Ask for approval; it is not unrestricted access.</li>
+      <li><strong>Full access:</strong> Allow unrestricted access to the internet and files on the computer. This has the broadest impact; use only when you intentionally accept that level of access.</li>
+      <li><strong>Custom (<code>config.toml</code>):</strong> Use sandbox and approval rules defined in a custom configuration.</li>
+    </ul>
+    <p>The <strong>sandbox</strong> sets which files and network resources the agent can access; <strong>approvals</strong> set when it pauses or routes a request for automatic review. These are separate controls. Available modes can vary by client, environment, configuration, and organization policy, so check the active settings before starting consequential work. Prefer the least permissive mode that supports the task.</p>
+    <p>See <a href="https://learn.chatgpt.com/docs/permission-modes">OpenAI's permission modes guide</a> for current behavior and setup details.</p>
+
+    <h2 id="what-is-a-sandbox">What is a sandbox?</h2>
+    <p>A sandbox is a constrained environment for an agent's local actions. It defines what files, commands, and network resources the agent can access; tools it launches, such as Git or test runners, inherit those limits. If an action goes beyond the sandbox, the approval policy determines whether it pauses for review. A sandbox limits access, but does not guarantee that an action or result is correct. See <a href="https://learn.chatgpt.com/docs/sandboxing">OpenAI's sandbox guide</a>.</p>
+
+    <h2 id="openai-codex">OpenAI Codex</h2>
+    <pre><code class="language-bash">TARGET=/absolute/path/to/your/project
+mkdir -p "$TARGET/.agents/skills"
+cp -R skills/ui-design "$TARGET/.agents/skills/"</code></pre>
+    <p>The agent definitions in <code>agents/</code> are platform-neutral source material. Adapt them to the custom subagent format supported by your Codex client, and install the portable skill in the project's <code>.agents/skills/</code> directory. See the official guides for <a href="https://developers.openai.com/codex/subagents">Codex subagents</a>, <a href="https://developers.openai.com/codex/skills">Codex skills</a>, and <a href="https://developers.openai.com/codex/guides/agents-md">Codex project instructions</a>.</p>
+    <p>For more about the portable roles, see the <a href="agentic-ai.html">Agentic AI page</a>.</p>
+  </main>
+</body>
+</html>
