@@ -37,8 +37,10 @@ jobs:
           cp agentic-ai.html _site/agentic-ai.html
           cp skills.html _site/skills.html
           cp ai-companies.html _site/ai-companies.html
+          cp ai-company-directory.html _site/ai-company-directory.html
           cp openai.html _site/openai.html
           cp anthropic.html _site/anthropic.html
+          cp cohere.html _site/cohere.html
           cp deepseek.html _site/deepseek.html
           cp google-gemini.html _site/google-gemini.html
           cp microsoft-copilot.html _site/microsoft-copilot.html
@@ -51,6 +53,8 @@ jobs:
           cp euria.html _site/euria.html
           cp greenpt.html _site/greenpt.html
           cp qwen.html _site/qwen.html
+          cp ai21-labs.html _site/ai21-labs.html
+          cp moreh.html _site/moreh.html
           cp site.css _site/site.css
           cp -R agents models skills _site/
           for path in examples integrations; do

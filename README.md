@@ -14,9 +14,11 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 - [Build a custom skill](#build-a-custom-skill)
 - [Workflows](#workflows)
 - [AI companies](#ai-companies)
+  - [Full AI Company Directory](#full-ai-company-directory)
   - [North America](#north-america)
     - [OpenAI](#openai)
     - [Anthropic](#anthropic)
+    - [Cohere](#cohere)
     - [Google Gemini](#google-gemini)
     - [Microsoft Copilot](#microsoft-copilot)
     - [Perplexity](#perplexity)
@@ -30,6 +32,8 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
     - [DeepSeek](#deepseek)
     - [Moonshot AI (Kimi)](#moonshot-ai-kimi)
     - [Qwen / Alibaba](#qwen-alibaba)
+    - [AI21 Labs (Israel)](#ai21-labs-israel)
+    - [Moreh (South Korea)](#moreh-south-korea)
 - [Cloud AI companies](#cloud-ai-companies)
 - [AI Personal Assistants](#ai-personal-assistants)
 - [Other AI providers](#other-ai-providers)
@@ -98,8 +102,10 @@ agent-skill-blueprints/
 ├── agentic-ai.html
 ├── skills.html
 ├── ai-companies.html
+├── ai-company-directory.html
 ├── openai.html
 ├── anthropic.html
+├── cohere.html
 ├── deepseek.html
 ├── google-gemini.html
 ├── microsoft-copilot.html
@@ -112,6 +118,8 @@ agent-skill-blueprints/
 ├── euria.html
 ├── greenpt.html
 ├── qwen.html
+├── ai21-labs.html
+├── moreh.html
 ├── site.css
 ├── .github/
 │   ├── skills/
@@ -218,6 +226,10 @@ Where a platform supports plugins, these blueprints can also be extended with to
 
 Browse provider-specific notes using the tabs on the [AI Companies page](ai-companies.html).
 
+### Full AI Company Directory
+
+Browse the larger [country-by-country AI company directory](ai-company-directory.html), which consolidates repeated entries from the supplied source list.
+
 ### North America
 
 #### OpenAI
@@ -231,6 +243,12 @@ Explore the dedicated [OpenAI guide](openai.html) for ChatGPT, Codex, model guid
 **Country of origin:** United States (USA). **Continent:** North America.
 
 Explore the dedicated [Anthropic / Claude guide](anthropic.html) for Claude Code, model choices, API pricing, and official documentation.
+
+#### Cohere
+
+**Country of origin:** Canada. **Continent:** North America.
+
+Cohere builds foundational models and enterprise AI solutions; it says it was founded in Toronto in 2019. See the [Cohere guide](cohere.html), [official site](https://cohere.com/), [about page](https://cohere.com/about), or [developer documentation](https://docs.cohere.com/).
 
 #### Google Gemini
 
@@ -302,6 +320,18 @@ Moonshot AI develops the Kimi assistant and model family; Kimi is a product, not
 
 Qwen is Alibaba Cloud's family of large language and multimodal models, and Alibaba's Qwen app provides an AI assistant. See the [Qwen guide](qwen.html), [Qwen chat](https://qwen.ai/), [Alibaba Cloud Qwen page](https://www.alibabacloud.com/en/solutions/generative-ai/qwen), or [Alibaba Group](https://www.alibabagroup.com/en-US/about-alibaba).
 
+#### AI21 Labs (Israel)
+
+**Country of origin:** Israel. **Continent:** Asia.
+
+AI21 Labs develops enterprise AI systems, including the Jamba family of open models and AI21 Maestro. See the [AI21 Labs guide](ai21-labs.html), [official site](https://www.ai21.com/), or [developer documentation](https://docs.ai21.com/).
+
+#### Moreh (South Korea)
+
+**Country of origin:** South Korea. **Continent:** Asia.
+
+Moreh develops software for AI inference across heterogeneous accelerators. Its official history notes that the company incorporated its headquarters in the United States in 2021. See the [Moreh guide](moreh.html) or [official site](https://moreh.io/).
+
 ## Cloud AI companies
 
 Cloud platforms that provide hosted AI models and services:
@@ -319,6 +349,8 @@ This section lists personal-assistant products separately from the provider guid
 - [Euria (Infomaniak)](euria.html)
 - [GreenPT Chat](greenpt.html)
 - [Qwen Chat (Alibaba)](qwen.html)
+- [CamoCopy](https://www.camocopy.com/)
+- [xPrivo](https://www.xprivo.com/)
 - [Siri AI (Apple)](https://www.apple.com/apple-intelligence/)
 
 ## Other AI providers
