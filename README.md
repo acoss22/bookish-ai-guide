@@ -66,6 +66,27 @@ An artificial neural network is made of connected mathematical units arranged in
 
 The name and basic inspiration come from the way biological neurons connect and pass signals, but the similarity is limited: artificial units are simple calculations, not realistic brain cells. A neural network is not a digital brain, and using one does not by itself imply human-like understanding or consciousness.
 
+### How a neural network processes an image
+
+Imagine a neural network that reads a handwritten digit. Here’s how it turns a picture into a prediction.
+
+#### The Input Layer
+
+The input layer holds the numbers that describe the example. For a 28 × 28 grayscale image, that’s 784 numbers, one for each pixel. Each number tells the network how light or dark that pixel is.
+
+#### The Hidden Layers
+
+Each hidden layer combines values from the previous layer using **weights** learned during training. An **activation function** then transforms each result before passing it on. Early layers might detect short strokes and curves. Later layers might combine them to recognize a loop, a useful clue when telling a 3 from an 8.
+
+#### The Output Layer
+
+The output layer produces the prediction. For digit recognition, it can give a probability for each digit from 0 to 9. If the network assigns 80% to 8, 15% to 3 and 5% to the other digits combined, it predicts 8.
+
+#### How the Network Learns
+
+During **training**, the network compares its prediction with the correct digit. A **loss function** measures the error. **Backpropagation** calculates how changing each weight would affect the loss, and an **optimizer** uses that information to update the weights. Using the trained network to predict a digit in a new image is called **inference**.
+
+
 ### How neural networks relate to AI
 
 Neural networks are one family of AI models, not a synonym for AI. Many current systems—including image recognition and large language models—use deep neural networks; other AI methods do not. In a neural network layer, many calculations can also run at the same time on hardware such as GPUs. This computational parallelism helps process large models and datasets, and is distinct from the loose analogy to biological brains.
