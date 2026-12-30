@@ -15,6 +15,7 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 - [Workflows](#workflows)
 - [OpenAI](#openai)
 - [Anthropic](#anthropic)
+- [DeepSeek](#deepseek)
 - [Other AI providers](#other-ai-providers)
 - [Working with agents and skills](#working-with-agents-and-skills)
 - [Other tools or manual use](#other-tools-or-manual-use)
@@ -82,6 +83,7 @@ agent-skill-blueprints/
 ├── skills.html
 ├── openai.html
 ├── anthropic.html
+├── deepseek.html
 ├── site.css
 ├── agents/
 │   ├── cybersecurity-engineer.md
@@ -186,6 +188,12 @@ Explore the dedicated [OpenAI guide](openai.html) for ChatGPT, Codex, model guid
 **Country of origin:** United States (USA).
 
 Explore the dedicated [Anthropic / Claude guide](anthropic.html) for Claude Code, model choices, API pricing, and official documentation.
+
+## DeepSeek
+
+**Country of origin:** China.
+
+The [DeepSeek page](deepseek.html) is reserved for provider information; product, model, pricing, and integration details will be added later.
 
 ## Other AI providers
 
