@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A country-by-country directory of notable AI companies across the Americas, Asia, Europe, and Oceania.">
   <title>AI Company Directory | Bookish AI Guide</title>
-  <link rel="stylesheet" href="site.css?v=2">
+  <link rel="stylesheet" href="site.css?v=3">
 </head>
 <body>
   <main>
@@ -20,7 +20,20 @@
     <p>This country-by-country directory is based on the company list you provided. Repeated entries are consolidated; companies with a dedicated guide link to that profile. The list is a reference catalogue, not a ranking or endorsement.</p>
     <p><a href="https://en.wikipedia.org/wiki/List_of_artificial_intelligence_companies">Source list: Wikipedia</a></p>
 
-    <h2>Americas</h2>
+    <div id="continent-filter" class="continent-filter" role="group" aria-label="Filter companies by continent" hidden>
+      <p class="continent-filter-label">Filter by continent</p>
+      <div class="continent-filter-buttons">
+        <button type="button" class="continent-filter-button" data-continent-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="continent-filter-button" data-continent-filter="americas" aria-pressed="false">Americas</button>
+        <button type="button" class="continent-filter-button" data-continent-filter="asia" aria-pressed="false">Asia</button>
+        <button type="button" class="continent-filter-button" data-continent-filter="europe" aria-pressed="false">Europe</button>
+        <button type="button" class="continent-filter-button" data-continent-filter="oceania" aria-pressed="false">Oceania</button>
+      </div>
+      <p class="continent-filter-status" data-filter-status role="status" aria-live="polite" aria-atomic="true">Showing all continents.</p>
+    </div>
+
+    <section class="continent-section" data-continent="americas">
+    <h2 id="americas">Americas</h2>
     <h3>Canada</h3>
     <ul>
       <li>BlueDot</li>
@@ -119,7 +132,10 @@
       <li>1X Technologies</li>
     </ul>
 
-    <h2>Asia</h2>
+    </section>
+
+    <section class="continent-section" data-continent="asia">
+    <h2 id="asia">Asia</h2>
     <h3>China</h3>
     <ul>
       <li>01.AI</li>
@@ -202,7 +218,10 @@
       <li>G42</li>
     </ul>
 
-    <h2>Europe</h2>
+    </section>
+
+    <section class="continent-section" data-continent="europe">
+    <h2 id="europe">Europe</h2>
     <h3>France</h3>
     <ul>
       <li>H Company</li>
@@ -262,7 +281,10 @@
       <li>Wayve</li>
     </ul>
 
-    <h2>Oceania</h2>
+    </section>
+
+    <section class="continent-section" data-continent="oceania">
+    <h2 id="oceania">Oceania</h2>
     <h3>Australia</h3>
     <ul>
       <li>Appen</li>
@@ -270,6 +292,41 @@
       <li>Leonardo.Ai</li>
       <li>Trellis Data</li>
     </ul>
+    </section>
   </main>
+  <script>
+    const filterBar = document.getElementById("continent-filter");
+    if (!filterBar) {
+      throw new Error("Continent filter controls are missing.");
+    }
+
+    const filterButtons = filterBar.querySelectorAll("[data-continent-filter]");
+    const continentSections = document.querySelectorAll(".continent-section[data-continent]");
+    const filterStatus = filterBar.querySelector("[data-filter-status]");
+
+    if (continentSections.length === 0 || filterButtons.length === 0 || !filterStatus) {
+      throw new Error("Continent filter controls or sections are missing.");
+    }
+
+    for (const button of filterButtons) {
+      button.addEventListener("click", () => {
+        const selectedContinent = button.dataset.continentFilter;
+
+        for (const section of continentSections) {
+          section.hidden = selectedContinent !== "all" && section.dataset.continent !== selectedContinent;
+        }
+
+        for (const filterButton of filterButtons) {
+          filterButton.setAttribute("aria-pressed", String(filterButton === button));
+        }
+
+        filterStatus.textContent = selectedContinent === "all"
+          ? "Showing all continents."
+          : `Showing ${button.textContent} only.`;
+      });
+    }
+
+    filterBar.hidden = false;
+  </script>
 </body>
 </html>
