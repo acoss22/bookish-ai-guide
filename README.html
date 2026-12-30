@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A guide to reusable AI agents, skills, workflows, models, and reference templates.">
+  <title>Hi, welcome to this AI guide!</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #24292f; background: #fff; }
+    body { margin: 0; line-height: 1.65; }
+    main { max-width: 960px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    h1, h2, h3, h4 { line-height: 1.25; margin-top: 2rem; }
+    h1 { margin-top: 0; font-size: 2.2rem; }
+    h2 { padding-bottom: .35rem; border-bottom: 1px solid #d8dee4; }
+    a { color: #0969da; }
+    table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.25rem 0; }
+    th, td { padding: .55rem .75rem; border: 1px solid #d0d7de; text-align: left; vertical-align: top; }
+    th { background: #f6f8fa; }
+    code { padding: .15em .35em; border-radius: 4px; background: #f6f8fa; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; }
+    pre { overflow-x: auto; padding: 1rem; border-radius: 6px; background: #f6f8fa; line-height: 1.5; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { margin: 1rem 0; padding: .1rem 1rem; color: #57606a; border-left: 4px solid #d0d7de; }
+    hr { border: 0; border-top: 1px solid #d8dee4; }
+    @media (max-width: 640px) { main { padding: 1.25rem 1rem 3rem; } h1 { font-size: 1.8rem; } }
+  </style>
+</head>
+<body>
+  <main>
+<h1 id="hi-welcome-to-this-ai-guide">Hi, welcome to this AI guide!</h1>
+<p>This is a collection of reusable AI agent definitions, skills, workflows, model guidance, and reference templates for building specialized, reliable AI assistants.</p>
+<p>This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, Technical Writer, and Prompt Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, Operational Reliability, Prompting, and Atomic UI Components skills. The design content is intentionally independent of any framework, product, or visual style.</p>
+<h2 id="table-of-contents">Table of contents</h2>
+<ul>
+<li><a href="#glossary">Glossary</a></li>
+<li><a href="#what-an-agent-and-a-skill-do">What an agent and a skill do</a></li>
+<li><a href="#included-blueprints">Included blueprints</a></li>
+<li><a href="#prompting">Prompting</a></li>
+<li><a href="#repository-layout">Repository layout</a></li>
+<li><a href="#build-a-custom-skill">Build a custom skill</a></li>
+<li><a href="#workflows">Workflows</a></li>
+<li><a href="#openai">OpenAI</a><ul>
+<li><a href="#chatgpt-dots">ChatGPT Dots</a></li>
+<li><a href="#chatgpt-plan-pricing">ChatGPT plan pricing</a></li>
+<li><a href="#permission-modes">Permission modes</a></li>
+<li><a href="#what-is-a-sandbox">What is a sandbox?</a></li>
+<li><a href="#openai-codex">OpenAI Codex</a></li>
+</ul>
+</li>
+<li><a href="#anthropic">Anthropic</a><ul>
+<li><a href="#claude-code">Claude Code</a></li>
+<li><a href="#claude-models-and-api-pricing">Claude models and API pricing</a></li>
+</ul>
+</li>
+<li><a href="#other-ai-providers">Other AI providers</a></li>
+<li><a href="#working-with-agents-and-skills">Working with agents and skills</a></li>
+<li><a href="#other-tools-or-manual-use">Other tools or manual use</a></li>
+<li><a href="#design-philosophy">Design philosophy</a></li>
+<li><a href="#sources-and-inspiration">Sources and inspiration</a></li>
+<li><a href="#project-status">Project status</a></li>
+</ul>
+<h2 id="glossary">Glossary</h2>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Agent</strong></td>
+<td>An AI assistant configured with a role, responsibilities, boundaries, and deliverables that uses task context and available tools to do work.</td>
+</tr>
+<tr>
+<td><strong><code>AGENTS.md</code></strong></td>
+<td>A Markdown file containing persistent project or user instructions for a coding agent. It provides context and conventions; it is not itself an agent or a workflow.</td>
+</tr>
+<tr>
+<td><strong>Skill</strong></td>
+<td>A reusable set of instructions for a specific capability, such as testing or accessibility, that an agent can apply when relevant.</td>
+</tr>
+<tr>
+<td><strong>Workflow</strong></td>
+<td>An ordered process that coordinates people, agents, and skills, with defined inputs, handoffs, approval points, and completion checks.</td>
+</tr>
+<tr>
+<td><strong>Prompt</strong></td>
+<td>A request that tells an AI what result is wanted, with relevant context, output expectations, and boundaries as needed.</td>
+</tr>
+<tr>
+<td><strong>Plugin</strong></td>
+<td>A platform-specific integration that can connect an assistant to tools or external services, subject to its permissions.</td>
+</tr>
+<tr>
+<td><strong>Model</strong></td>
+<td>The AI system selected to interpret context and generate a response or perform a task; available capabilities and settings vary.</td>
+</tr>
+<tr>
+<td><strong>Sandbox</strong></td>
+<td>A constrained execution environment that limits which local files, commands, or network resources an agent can access.</td>
+</tr>
+<tr>
+<td><strong>Permission mode</strong></td>
+<td>A setting that combines or selects access boundaries and approval behavior for agent actions.</td>
+</tr>
+<tr>
+<td><strong>Dot</strong></td>
+<td>ChatGPT&#39;s always-on agent feature for ongoing work; distinct from the portable agent definitions in this repository.</td>
+</tr>
+</tbody></table>
+<p>For platform-specific terminology, see <a href="https://learn.chatgpt.com/docs/glossary">OpenAI&#39;s Codex glossary</a>.</p>
+<h2 id="what-an-agent-and-a-skill-do">What an agent and a skill do</h2>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>Responsibility</th>
+<th>Use when</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent</td>
+<td>Defines a specialist&#39;s role, responsibilities, boundaries, and expected deliverables.</td>
+<td>A dedicated specialist should own or independently review a task.</td>
+</tr>
+<tr>
+<td>Skill</td>
+<td>Defines a reusable method, standards, decision criteria, and supporting resources.</td>
+<td>Any agent needs that capability, including an agent with a different role.</td>
+</tr>
+<tr>
+<td>Project instructions</td>
+<td>Provide local conventions, project constraints, and preferred ways of working.</td>
+<td>All relevant work must respect project-specific rules.</td>
+</tr>
+</tbody></table>
+<p>An agent is not merely a long skill, and a skill does not need its own agent. Agents can use several skills, and one skill can be applied by several agents. The host decides whether to load instructions into the current agent or delegate to another agent.</p>
+<h2 id="included-blueprints">Included blueprints</h2>
+<ul>
+<li><a href="agents/devops-engineer.md">DevOps Engineer agent</a>: improves CI/CD, infrastructure automation, deployment workflows, and developer platforms.</li>
+<li><a href="agents/site-reliability-engineer.md">Site Reliability Engineer agent</a>: focuses on production reliability, observability, service objectives, and incident readiness.</li>
+<li><a href="agents/technical-writer.md">Technical Writer agent</a>: creates and maintains accurate, audience-focused technical documentation.</li>
+<li><a href="agents/prompt-engineer.md">Prompt Engineer agent</a>: designs, reviews, and refines clear, reusable prompts and evaluation criteria.</li>
+<li><a href="agents/ux-specialist.md">UX Specialist agent</a>: focuses on user needs, journeys, information architecture, and usability evaluation.</li>
+<li><a href="agents/ui-designer.md">UI Designer agent</a>: owns the design assignment, selects the mode, respects scope, and returns a usable deliverable.</li>
+<li><a href="agents/fullstack-software-engineer.md">Full-Stack Software Engineer agent</a>: implements, debugs, reviews, and extends web applications across the stack.</li>
+<li><a href="agents/cybersecurity-engineer.md">Cybersecurity Engineer agent</a>: provides defensive security review, threat modeling, and remediation within authorized scope.</li>
+<li><a href="agents/qa-engineer.md">QA Engineer agent</a>: plans and validates tests, improves regression coverage, and reports evidence-based defects.</li>
+<li><a href="skills/ui-design/SKILL.md">UI Design skill</a>: supplies the repeatable workflow for usability, visual design, interaction, responsive behavior, accessibility, design systems, and review.</li>
+<li><a href="skills/code-review/SKILL.md">Code Review skill</a>: provides an evidence-based workflow for reviewing code changes for correctness, regressions, and maintainability.</li>
+<li><a href="skills/testing/SKILL.md">Testing skill</a>: provides risk-based guidance for test strategy, meaningful test cases, reliable automation, and reporting results.</li>
+<li><a href="skills/accessibility/SKILL.md">Accessibility skill</a>: provides practical guidance for inclusive design, WCAG evaluation, and accessible remediation.</li>
+<li><a href="skills/security-review/SKILL.md">Security Review skill</a>: provides defensive, evidence-based guidance for authorized security reviews and safe remediation.</li>
+<li><a href="skills/documentation/SKILL.md">Documentation skill</a>: guides accurate, task-oriented documentation and docs-as-code validation.</li>
+<li><a href="skills/operational-reliability/SKILL.md">Operational Reliability skill</a>: guides service objectives, observability, resilience, recovery, and safe incident readiness.</li>
+<li><a href="skills/prompting/SKILL.md">Prompting skill</a>: guides prompts that clearly state goal, context, output, and boundaries.</li>
+<li><a href="skills/atomic-ui-components/SKILL.md">Atomic UI Components skill</a>: guides reusable component composition with Atomic Design where it fits the project&#39;s architecture.</li>
+<li><a href="models/openai.md">OpenAI model guide</a>: explains when to choose GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, or GPT-6 Luna.</li>
+<li><a href="skills/ui-design/references/accessibility.md">Accessibility reference</a>: provides focused WCAG 2.2 AA checks and evidence guidance for UI work.</li>
+<li><a href="skills/ui-design/references/review-checklist.md">Review checklist</a>: criteria, severity, findings, and verification.</li>
+<li><a href="examples/AGENTS.md">Example project instructions</a>: optional project-specific routing example; adapt rather than overwrite existing instructions.</li>
+<li><a href="examples/ui-design-workflow.md">Example prompts and evaluation rubric</a>: agent-plus-skill, skill-only, review, and negative-trigger scenarios.</li>
+</ul>
+<h2 id="prompting">Prompting</h2>
+<p>Start with the result you need. For larger tasks, include the parts that matter:</p>
+<ul>
+<li><strong>Goal:</strong> What should ChatGPT do?</li>
+<li><strong>Context:</strong> What information or sources will help?</li>
+<li><strong>Output:</strong> What format, length, or level of detail do you need?</li>
+<li><strong>Boundaries:</strong> What must stay unchanged? What should ChatGPT avoid or check with you before it acts?</li>
+</ul>
+<p>Use only the parts that are useful; a short prompt is often enough. Review the response and refine it with a specific follow-up. For the full workflow, see the <a href="skills/prompting/SKILL.md">Prompting skill</a> and <a href="https://learn.chatgpt.com/docs/prompting">OpenAI&#39;s prompting guide</a>.</p>
+<h2 id="repository-layout">Repository layout</h2>
+<pre><code class="language-text">agent-skill-blueprints/
+├── README.md
+├── agents/
+│   ├── cybersecurity-engineer.md
+│   ├── devops-engineer.md
+│   ├── fullstack-software-engineer.md
+│   ├── qa-engineer.md
+│   ├── site-reliability-engineer.md
+│   ├── technical-writer.md
+│   ├── prompt-engineer.md
+│   ├── ux-specialist.md
+│   └── ui-designer.md
+├── skills/
+│   ├── ui-design/
+│   │   ├── SKILL.md
+│   │   └── references/
+│   │       ├── accessibility.md
+│   │       └── review-checklist.md
+│   ├── code-review/
+│   │   └── SKILL.md
+│   ├── accessibility/
+│   │   └── SKILL.md
+│   ├── security-review/
+│   │   └── SKILL.md
+│   ├── documentation/
+│   │   └── SKILL.md
+│   ├── operational-reliability/
+│   │   └── SKILL.md
+│   ├── prompting/
+│   │   └── SKILL.md
+│   ├── atomic-ui-components/
+│   │   └── SKILL.md
+│   └── testing/
+│       └── SKILL.md
+├── models/
+│   └── openai.md
+├── integrations/
+│   └── codex/
+│       └── ui-designer.toml
+└── examples/
+    ├── AGENTS.md
+    └── ui-design-workflow.md
+</code></pre>
+<p>The Markdown agent definition is the canonical role document. The skill follows the open Agent Skills specification. The bundled Codex configuration is an adapter for its native agent format. Agent definitions do not have a single universal execution format; platform-specific configuration is deliberately separated.</p>
+<h2 id="build-a-custom-skill">Build a custom skill</h2>
+<p>A skill is a reusable workflow for a capability that may be needed by more than one agent. Start with a repeatable task and clear activation conditions; keep role, persona, and broad ownership in an agent definition instead.</p>
+<ol>
+<li>Create a folder such as <code>skills/my-skill/</code> with a <code>SKILL.md</code> file.</li>
+<li>Add frontmatter with a unique, lowercase, hyphenated <code>name</code> and a <code>description</code> that says what the skill does and when to use it.</li>
+<li>Write concise, actionable instructions: the workflow, decision criteria, important boundaries, and expected output.</li>
+<li>Put substantial supporting material in nearby <code>references/</code>, <code>scripts/</code>, or <code>assets/</code> directories and link to it from <code>SKILL.md</code>. Keep the main instructions focused.</li>
+<li>Test the skill with representative requests that should activate it and nearby requests that should not. Check whether the instructions produce the intended result, then refine the description and workflow.</li>
+<li>Add the skill to the README and available-skills catalog, and update relevant agents to point to it.</li>
+</ol>
+<p>Minimal starting point:</p>
+<pre><code class="language-markdown">---
+name: my-skill
+description: Help with [capability]. Use when [specific task or trigger].
+---
+
+# My Skill
+
+## Workflow
+
+1. Establish the task and relevant context.
+2. Apply the method and check the result.
+3. Report the outcome, evidence, and limitations.
+</code></pre>
+<p>See the <a href="https://agentskills.io/specification">Agent Skills specification</a> for the portable skill format.</p>
+<h2 id="workflows">Workflows</h2>
+<p>A workflow describes how to move from a goal to a reviewed outcome. It can coordinate several agents and skills in sequence; it does not have to be an automated pipeline. An agent defines a role, and a skill defines a reusable method. A workflow defines which roles and methods to apply, in what order, and what condition allows each phase to continue.</p>
+<p>A useful workflow specifies:</p>
+<ul>
+<li><strong>Goal and start conditions:</strong> What request starts it, what information is required, and what “done” means.</li>
+<li><strong>Phases and ownership:</strong> Which agent or person handles each step, which skills apply, and what artifact or decision is handed off.</li>
+<li><strong>Boundaries and approvals:</strong> What may happen automatically, what requires human review, and what must not change.</li>
+<li><strong>Validation:</strong> How to check the output against the goal and report evidence, failures, and unknowns.</li>
+<li><strong>Recovery:</strong> What can be rolled back, who can do it, and what to do if a phase fails or cannot be safely reversed.</li>
+</ul>
+<p>For example, a feature workflow might have the Full-Stack Engineer inspect the request and propose a plan, wait for a human to approve it, implement the approved scope using relevant skills, and hand the change to QA for validation. A human then reviews the result before merge or deployment. The workflow should define the acceptance checks and a recovery path before any consequential change.</p>
+<p>Where a platform supports plugins, these blueprints can also be extended with tool or service integrations. Keep plugin permissions scoped and make consequential external actions explicit.</p>
+<h2 id="openai">OpenAI</h2>
+<p><strong>Country of origin:</strong> United States (USA).</p>
+<h3 id="chatgpt-dots">ChatGPT Dots</h3>
+<p>A <strong>Dot</strong> is ChatGPT&#39;s always-on agent for ongoing work across tools and projects. It can keep working between conversations and ask you for input when a decision needs you. Unlike the portable agent definitions in this repository, a Dot is a ChatGPT product feature with its own cloud computer and browser; availability and connected capabilities depend on your account and settings. Give it clear scope and review its results. See <a href="https://learn.chatgpt.com/docs/dots">OpenAI&#39;s Dots guide</a>.</p>
+<h3 id="chatgpt-plan-pricing">ChatGPT plan pricing</h3>
+<p>ChatGPT offers free and paid individual plans, plus plans for organizations. Prices, features, usage limits, and availability can vary by country, currency, billing platform, and workspace. Compare current options on <a href="https://chatgpt.com/pricing/">OpenAI&#39;s pricing page</a>. ChatGPT subscriptions do not generally include API usage, which is billed separately.</p>
+<p><em>Pricing information last checked: December 29, 2026.</em></p>
+<h3 id="permission-modes">Permission modes</h3>
+<p>Permission modes set how an agent may perform local actions, such as editing files, running commands, or accessing the internet. Four modes are described in the current ChatGPT and Codex guidance:</p>
+<ul>
+<li><strong>Ask for approval:</strong> Pause for your approval for actions such as editing files outside the workspace or using the internet. Choose this when you want to review those requests yourself.</li>
+<li><strong>Approve for me:</strong> Send eligible approval requests to automatic review. It uses the same workspace-write sandbox as Ask for approval; it is not unrestricted access.</li>
+<li><strong>Full access:</strong> Allow unrestricted access to the internet and files on the computer. This has the broadest impact; use only when you intentionally accept that level of access.</li>
+<li><strong>Custom (<code>config.toml</code>):</strong> Use sandbox and approval rules defined in a custom configuration.</li>
+</ul>
+<p>The <strong>sandbox</strong> sets which files and network resources the agent can access; <strong>approvals</strong> set when it pauses or routes a request for automatic review. These are separate controls. Available modes can vary by client, environment, configuration, and organization policy, so check the active settings before starting consequential work. Prefer the least permissive mode that supports the task.</p>
+<p>See <a href="https://learn.chatgpt.com/docs/permission-modes">OpenAI&#39;s permission modes guide</a> for current behavior and setup details.</p>
+<h3 id="what-is-a-sandbox">What is a sandbox?</h3>
+<p>A sandbox is a constrained environment for an agent&#39;s local actions. It defines what files, commands, and network resources the agent can access; tools it launches, such as Git or test runners, inherit those limits. If an action goes beyond the sandbox, the approval policy determines whether it pauses for review. A sandbox limits access, but does not guarantee that an action or result is correct. See <a href="https://learn.chatgpt.com/docs/sandboxing">OpenAI&#39;s sandbox guide</a>.</p>
+<h3 id="openai-codex">OpenAI Codex</h3>
+<pre><code class="language-bash">TARGET=/absolute/path/to/your/project
+mkdir -p &quot;$TARGET/.codex/agents&quot; &quot;$TARGET/.agents/skills&quot;
+cp integrations/codex/ui-designer.toml &quot;$TARGET/.codex/agents/ui-designer.toml&quot;
+cp -R skills/ui-design &quot;$TARGET/.agents/skills/&quot;
+</code></pre>
+<p>The <a href="integrations/codex/ui-designer.toml">Codex agent adapter</a> contains the same role instructions in TOML. Ask Codex to delegate to the ui-designer agent and apply the ui-design skill, or explicitly invoke <code>$ui-design</code> without delegation. If useful, merge the relevant parts of the example AGENTS.md into the target project&#39;s existing AGENTS.md.</p>
+<p>When editing the canonical agent Markdown, update the adapter&#39;s name, description, and developer_instructions to match.</p>
+<h2 id="anthropic">Anthropic</h2>
+<p><strong>Country of origin:</strong> United States (USA).</p>
+<h3 id="claude-code">Claude Code</h3>
+<pre><code class="language-bash">TARGET=/absolute/path/to/your/project
+mkdir -p &quot;$TARGET/.claude/agents&quot; &quot;$TARGET/.claude/skills&quot;
+cp agents/ui-designer.md &quot;$TARGET/.claude/agents/ui-designer.md&quot;
+cp -R skills/ui-design &quot;$TARGET/.claude/skills/&quot;
+</code></pre>
+<p>Open the copied agent definition. To preload the skill automatically when this subagent starts, add the following field inside its YAML frontmatter, after the description:</p>
+<pre><code class="language-yaml">skills:
+  - ui-design
+</code></pre>
+<p>Start Claude Code in the target project and ask it to use the ui-designer agent. The installed skill may also be invoked directly with <code>/ui-design</code> or selected by the host based on the request. The preload field is Claude-specific, not part of the portable skill format.</p>
+<h3 id="claude-models-and-api-pricing">Claude models and API pricing</h3>
+<p>Anthropic currently recommends <strong>Claude Opus 5.6</strong> as a starting point for most workloads. Choose <strong>Claude Fable 5.2</strong> for demanding reasoning and long-horizon agentic work, especially if evaluations on Opus at higher effort still fall short. <strong>Sonnet 5.6</strong> balances speed and intelligence; <strong>Haiku 5.5</strong> is aimed at high-volume, latency-sensitive tasks.</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>API model ID</th>
+<th>Typical use</th>
+<th align="right">Input price / MTok</th>
+<th align="right">Output price / MTok</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://platform.claude.com/docs/en/models/fable-5-2/overview">Claude Fable 5.2</a></td>
+<td><code>claude-fable-5-2</code></td>
+<td>Demanding reasoning and long-horizon agentic work</td>
+<td align="right">$8</td>
+<td align="right">$40</td>
+</tr>
+<tr>
+<td><a href="https://platform.claude.com/docs/en/models/opus-5-6/overview">Claude Opus 5.6</a></td>
+<td><code>claude-opus-5-6</code></td>
+<td>Long-running agentic coding and knowledge work</td>
+<td align="right">$4</td>
+<td align="right">$20</td>
+</tr>
+<tr>
+<td><a href="https://platform.claude.com/docs/en/models/sonnet-5-6/overview">Claude Sonnet 5.6</a></td>
+<td><code>claude-sonnet-5-6</code></td>
+<td>Everyday tasks; balance of speed and intelligence</td>
+<td align="right">$2</td>
+<td align="right">$10</td>
+</tr>
+<tr>
+<td><a href="https://platform.claude.com/docs/en/models/haiku-5-5/overview">Claude Haiku 5.5</a></td>
+<td><code>claude-haiku-5-5</code></td>
+<td>High-volume, latency-sensitive tasks</td>
+<td align="right">$0.10 up to 100K input tokens; $0.50 above 100K</td>
+<td align="right">$0.50 up to 100K input tokens; $2.50 above 100K</td>
+</tr>
+</tbody></table>
+<p>Prices are in USD per million tokens (MTok) for the Anthropic API&#39;s base input and output rates. All four models support text and image input, text output, multilingual capabilities, and tool use; each has a 1M-token context window and up to 128K output tokens. Prompt caching, batch processing, long-context requests, and third-party cloud platforms may have different pricing. Check the <a href="https://platform.claude.com/docs/en/about-claude/pricing">official pricing page</a> and <a href="https://platform.claude.com/docs/en/models/overview">model comparison</a> before choosing a model. Organizations using zero data retention should also review the <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#model-specific-data-retention-requirements">model-specific data retention requirements</a> for Opus 5.6 and Fable 5.2.</p>
+<p><em>Model and pricing information checked December 30, 2026.</em></p>
+<h2 id="other-ai-providers">Other AI providers</h2>
+<p>Add a subsection here for each additional AI provider, adapting the topics to its products and tools.</p>
+<h3 id="provider-name">Provider name</h3>
+<ul>
+<li><strong>Products and models:</strong> Add relevant product or model guidance.</li>
+<li><strong>Tools and integrations:</strong> Add setup or usage instructions.</li>
+<li><strong>Official references:</strong> Add links to the provider&#39;s documentation.</li>
+</ul>
+<h2 id="working-with-agents-and-skills">Working with agents and skills</h2>
+<p>A human sets the goal, scope, and approval boundaries. The agent can investigate, plan, and do the authorized work; the human reviews important decisions and the final result. Skills provide repeatable methods, while the agent applies them to the task.</p>
+<p>For complex, multi-step, or consequential work:</p>
+<ol>
+<li><strong>Set direction:</strong> State the goal, relevant context and sources, success criteria, and boundaries. Clarify what must remain unchanged.</li>
+<li><strong>Plan first:</strong> Ask the agent to inspect the available information and propose a plan, including dependencies, risks, checks, and recovery. Do not treat “then” as implicit permission: define the condition that allows the next phase to begin.</li>
+<li><strong>Review and approve:</strong> Check that the plan meets the goal and that the agent has the information and access it needs. Approve the plan and scope before delegating execution. If information or authority is missing, have the agent ask rather than guess or proceed.</li>
+<li><strong>Execute within scope:</strong> The agent should report blockers and unexpected risks. Require human approval before actions that publish, deploy, affect shared or production systems, or are difficult to reverse.</li>
+<li><strong>Verify and review:</strong> Ask for the changed files or artifacts, checks actually performed, results, remaining risks, and a concise explanation of how the outcome meets the success criteria. Review the result before relying on or sharing it.</li>
+<li><strong>Recover if needed:</strong> Before work that changes state, ask the agent to explain what can be rolled back, how, by whom, and under what conditions. Confirm that a backup, checkpoint, or other recovery path is available. If the agent cannot safely roll back, it should stop before acting and propose a recovery plan for human approval.</li>
+</ol>
+<p>For small, reversible tasks, a clear direct request may be enough; use the full plan-and-approval cycle when risk or uncertainty warrants it.</p>
+<p>Example prompt:</p>
+<blockquote>
+<p>Use the ui-designer agent with the ui-design and accessibility skills. First propose a plan to redesign a language-learning dashboard for mobile and desktop. Prioritize lesson continuation, reuse existing tokens, and include accessible interaction states. Define the success criteria, information needed, validation, and rollback approach. Wait for my approval before making changes.</p>
+</blockquote>
+<p>For routine work without delegation:</p>
+<blockquote>
+<p>Use the ui-design skill to improve this component&#39;s hierarchy, responsive layout, and accessible states. Preserve existing behavior.</p>
+</blockquote>
+<h2 id="other-tools-or-manual-use">Other tools or manual use</h2>
+<p>The source layout in this repository is a distribution layout, not automatically a host&#39;s discovery directory. Copy the full skill folder, including its references. Do not overwrite existing project configuration or same-named skills without reviewing them. Run the platform-specific shell commands above from the root of this blueprint checkout and replace <code>TARGET</code> with the absolute path of your target project&#39;s root.</p>
+<p>Use the full Markdown role instructions as the specialist&#39;s instructions and load the skill folder through the host&#39;s supported skill mechanism. Where no skills mechanism exists, include SKILL.md in the task context and provide the relevant reference files when requested. Map agent definitions to the tool&#39;s documented format rather than assuming this YAML activates delegation everywhere.</p>
+<p>No additional tool permissions or connectors are declared. Rendering, browsing, testing, editing, and delegation depend on the host&#39;s actual capabilities and authorization.</p>
+<h2 id="design-philosophy">Design philosophy</h2>
+<p>Make interfaces easy to understand before making them impressive. Favor familiar, consistent behavior, clear action hierarchy, accessible contrast, visible feedback, error prevention, and meaningful originality. Use the existing design system unless a justified change is within scope. Treat validation as evidence, not a formality.</p>
+<p>When implementing UI components, prefer Atomic Design (atoms, molecules, organisms, templates, and pages) as an organization guideline. Follow the project&#39;s existing component architecture and avoid adding layers where they create unnecessary indirection.</p>
+<h2 id="sources-and-inspiration">Sources and inspiration</h2>
+<p>The instructions in this repository are independently written. They are informed by:</p>
+<ul>
+<li><a href="https://agentskills.io/specification">Agent Skills specification</a></li>
+<li><a href="https://github.com/anthropics/skills">Anthropic&#39;s official skills repository</a></li>
+<li><a href="https://github.com/anthropics/skills/tree/main/skills/frontend-design">Anthropic frontend-design example</a></li>
+<li><a href="https://code.claude.com/docs/en/sub-agents">Claude Code subagents</a></li>
+<li><a href="https://code.claude.com/docs/en/skills">Claude Code skills</a></li>
+<li><a href="https://developers.openai.com/codex/skills">OpenAI Codex skills</a></li>
+<li><a href="https://developers.openai.com/codex/subagents">OpenAI Codex subagents</a></li>
+<li><a href="https://developers.openai.com/codex/guides/agents-md">OpenAI Codex project instructions</a></li>
+<li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/">Nielsen Norman Group usability heuristics</a></li>
+<li><a href="https://www.w3.org/TR/WCAG22/">W3C WCAG 2.2</a></li>
+<li><a href="https://www.w3.org/WAI/ARIA/apg/">WAI-ARIA Authoring Practices Guide</a></li>
+</ul>
+<h2 id="project-status">Project status</h2>
+<p>Initial blueprint. The example prompts are provided for evaluation, not as evidence of tested model behavior. Test in your intended platforms and projects before relying on output in production. Review changes in actual rendered interfaces and user flows.</p>
+<p>Before publishing, choose a license for the repository (MIT or Apache-2.0 are common options for reusable templates), add a LICENSE file, and confirm any included third-party resources are permitted for redistribution. No third-party assets or copied skill text are included.</p>
+  </main>
+</body>
+</html>

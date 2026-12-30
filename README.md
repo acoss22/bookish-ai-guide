@@ -4,6 +4,31 @@ This is a collection of reusable AI agent definitions, skills, workflows, model 
 
 This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, Technical Writer, and Prompt Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, Operational Reliability, Prompting, and Atomic UI Components skills. The design content is intentionally independent of any framework, product, or visual style.
 
+## Table of contents
+
+- [Glossary](#glossary)
+- [What an agent and a skill do](#what-an-agent-and-a-skill-do)
+- [Included blueprints](#included-blueprints)
+- [Prompting](#prompting)
+- [Repository layout](#repository-layout)
+- [Build a custom skill](#build-a-custom-skill)
+- [Workflows](#workflows)
+- [OpenAI](#openai)
+  - [ChatGPT Dots](#chatgpt-dots)
+  - [ChatGPT plan pricing](#chatgpt-plan-pricing)
+  - [Permission modes](#permission-modes)
+  - [What is a sandbox?](#what-is-a-sandbox)
+  - [OpenAI Codex](#openai-codex)
+- [Anthropic](#anthropic)
+  - [Claude Code](#claude-code)
+  - [Claude models and API pricing](#claude-models-and-api-pricing)
+- [Other AI providers](#other-ai-providers)
+- [Working with agents and skills](#working-with-agents-and-skills)
+- [Other tools or manual use](#other-tools-or-manual-use)
+- [Design philosophy](#design-philosophy)
+- [Sources and inspiration](#sources-and-inspiration)
+- [Project status](#project-status)
+
 ## Glossary
 
 | Term | Definition |
@@ -163,17 +188,21 @@ For example, a feature workflow might have the Full-Stack Engineer inspect the r
 
 Where a platform supports plugins, these blueprints can also be extended with tool or service integrations. Keep plugin permissions scoped and make consequential external actions explicit.
 
-## ChatGPT Dots
+## OpenAI
+
+**Country of origin:** United States (USA).
+
+### ChatGPT Dots
 
 A **Dot** is ChatGPT's always-on agent for ongoing work across tools and projects. It can keep working between conversations and ask you for input when a decision needs you. Unlike the portable agent definitions in this repository, a Dot is a ChatGPT product feature with its own cloud computer and browser; availability and connected capabilities depend on your account and settings. Give it clear scope and review its results. See [OpenAI's Dots guide](https://learn.chatgpt.com/docs/dots).
 
-## ChatGPT plan pricing
+### ChatGPT plan pricing
 
 ChatGPT offers free and paid individual plans, plus plans for organizations. Prices, features, usage limits, and availability can vary by country, currency, billing platform, and workspace. Compare current options on [OpenAI's pricing page](https://chatgpt.com/pricing/). ChatGPT subscriptions do not generally include API usage, which is billed separately.
 
 *Pricing information last checked: December 29, 2026.*
 
-## Permission modes
+### Permission modes
 
 Permission modes set how an agent may perform local actions, such as editing files, running commands, or accessing the internet. Four modes are described in the current ChatGPT and Codex guidance:
 
@@ -186,9 +215,69 @@ The **sandbox** sets which files and network resources the agent can access; **a
 
 See [OpenAI's permission modes guide](https://learn.chatgpt.com/docs/permission-modes) for current behavior and setup details.
 
-## What is a sandbox?
+### What is a sandbox?
 
 A sandbox is a constrained environment for an agent's local actions. It defines what files, commands, and network resources the agent can access; tools it launches, such as Git or test runners, inherit those limits. If an action goes beyond the sandbox, the approval policy determines whether it pauses for review. A sandbox limits access, but does not guarantee that an action or result is correct. See [OpenAI's sandbox guide](https://learn.chatgpt.com/docs/sandboxing).
+
+### OpenAI Codex
+
+```bash
+TARGET=/absolute/path/to/your/project
+mkdir -p "$TARGET/.codex/agents" "$TARGET/.agents/skills"
+cp integrations/codex/ui-designer.toml "$TARGET/.codex/agents/ui-designer.toml"
+cp -R skills/ui-design "$TARGET/.agents/skills/"
+```
+
+The [Codex agent adapter](integrations/codex/ui-designer.toml) contains the same role instructions in TOML. Ask Codex to delegate to the ui-designer agent and apply the ui-design skill, or explicitly invoke `$ui-design` without delegation. If useful, merge the relevant parts of the example AGENTS.md into the target project's existing AGENTS.md.
+
+When editing the canonical agent Markdown, update the adapter's name, description, and developer_instructions to match.
+
+## Anthropic
+
+**Country of origin:** United States (USA).
+
+### Claude Code
+
+```bash
+TARGET=/absolute/path/to/your/project
+mkdir -p "$TARGET/.claude/agents" "$TARGET/.claude/skills"
+cp agents/ui-designer.md "$TARGET/.claude/agents/ui-designer.md"
+cp -R skills/ui-design "$TARGET/.claude/skills/"
+```
+
+Open the copied agent definition. To preload the skill automatically when this subagent starts, add the following field inside its YAML frontmatter, after the description:
+
+```yaml
+skills:
+  - ui-design
+```
+
+Start Claude Code in the target project and ask it to use the ui-designer agent. The installed skill may also be invoked directly with `/ui-design` or selected by the host based on the request. The preload field is Claude-specific, not part of the portable skill format.
+
+### Claude models and API pricing
+
+Anthropic currently recommends **Claude Opus 5.6** as a starting point for most workloads. Choose **Claude Fable 5.2** for demanding reasoning and long-horizon agentic work, especially if evaluations on Opus at higher effort still fall short. **Sonnet 5.6** balances speed and intelligence; **Haiku 5.5** is aimed at high-volume, latency-sensitive tasks.
+
+| Model | API model ID | Typical use | Input price / MTok | Output price / MTok |
+| --- | --- | --- | ---: | ---: |
+| [Claude Fable 5.2](https://platform.claude.com/docs/en/models/fable-5-2/overview) | `claude-fable-5-2` | Demanding reasoning and long-horizon agentic work | $8 | $40 |
+| [Claude Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/overview) | `claude-opus-5-6` | Long-running agentic coding and knowledge work | $4 | $20 |
+| [Claude Sonnet 5.6](https://platform.claude.com/docs/en/models/sonnet-5-6/overview) | `claude-sonnet-5-6` | Everyday tasks; balance of speed and intelligence | $2 | $10 |
+| [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/haiku-5-5/overview) | `claude-haiku-5-5` | High-volume, latency-sensitive tasks | $0.10 up to 100K input tokens; $0.50 above 100K | $0.50 up to 100K input tokens; $2.50 above 100K |
+
+Prices are in USD per million tokens (MTok) for the Anthropic API's base input and output rates. All four models support text and image input, text output, multilingual capabilities, and tool use; each has a 1M-token context window and up to 128K output tokens. Prompt caching, batch processing, long-context requests, and third-party cloud platforms may have different pricing. Check the [official pricing page](https://platform.claude.com/docs/en/about-claude/pricing) and [model comparison](https://platform.claude.com/docs/en/models/overview) before choosing a model. Organizations using zero data retention should also review the [model-specific data retention requirements](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#model-specific-data-retention-requirements) for Opus 5.6 and Fable 5.2.
+
+*Model and pricing information checked December 30, 2026.*
+
+## Other AI providers
+
+Add a subsection here for each additional AI provider, adapting the topics to its products and tools.
+
+### Provider name
+
+- **Products and models:** Add relevant product or model guidance.
+- **Tools and integrations:** Add setup or usage instructions.
+- **Official references:** Add links to the provider's documentation.
 
 ## Working with agents and skills
 
@@ -213,42 +302,9 @@ For routine work without delegation:
 
 > Use the ui-design skill to improve this component's hierarchy, responsive layout, and accessible states. Preserve existing behavior.
 
-## Install into a target project
+## Other tools or manual use
 
-The source layout in this repository is a distribution layout, not automatically a host's discovery directory. Copy the full skill folder, including its references. Do not overwrite existing project configuration or same-named skills without reviewing them. In the following shell commands, run from the root of this blueprint checkout and replace TARGET with the absolute path of your target project's root.
-
-### Claude Code
-
-```bash
-TARGET=/absolute/path/to/your/project
-mkdir -p "$TARGET/.claude/agents" "$TARGET/.claude/skills"
-cp agents/ui-designer.md "$TARGET/.claude/agents/ui-designer.md"
-cp -R skills/ui-design "$TARGET/.claude/skills/"
-```
-
-Open the copied agent definition. To preload the skill automatically when this subagent starts, add the following field inside its YAML frontmatter, after the description:
-
-```yaml
-skills:
-  - ui-design
-```
-
-Start Claude Code in the target project and ask it to use the ui-designer agent. The installed skill may also be invoked directly with `/ui-design` or selected by the host based on the request. The preload field is Claude-specific, not part of the portable skill format.
-
-### OpenAI Codex
-
-```bash
-TARGET=/absolute/path/to/your/project
-mkdir -p "$TARGET/.codex/agents" "$TARGET/.agents/skills"
-cp integrations/codex/ui-designer.toml "$TARGET/.codex/agents/ui-designer.toml"
-cp -R skills/ui-design "$TARGET/.agents/skills/"
-```
-
-The [Codex agent adapter](integrations/codex/ui-designer.toml) contains the same role instructions in TOML. Ask Codex to delegate to the ui-designer agent and apply the ui-design skill, or explicitly invoke `$ui-design` without delegation. If useful, merge the relevant parts of the example AGENTS.md into the target project's existing AGENTS.md.
-
-When editing the canonical agent Markdown, update the adapter's name, description, and developer_instructions to match.
-
-### Other tools or manual use
+The source layout in this repository is a distribution layout, not automatically a host's discovery directory. Copy the full skill folder, including its references. Do not overwrite existing project configuration or same-named skills without reviewing them. Run the platform-specific shell commands above from the root of this blueprint checkout and replace `TARGET` with the absolute path of your target project's root.
 
 Use the full Markdown role instructions as the specialist's instructions and load the skill folder through the host's supported skill mechanism. Where no skills mechanism exists, include SKILL.md in the task context and provide the relevant reference files when requested. Map agent definitions to the tool's documented format rather than assuming this YAML activates delegation everywhere.
 
