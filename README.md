@@ -47,8 +47,8 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 
 | Artifact | Responsibility | Use when |
 | --- | --- | --- |
-| Agent | Defines a specialist's role, responsibilities, boundaries, and expected deliverables. | A dedicated specialist should own or independently review a task. |
-| Skill | Defines a reusable method, standards, decision criteria, and supporting resources. | Any agent needs that capability, including an agent with a different role. |
+| [Agent](agentic-ai.html) | Defines a specialist's role, responsibilities, boundaries, and expected deliverables. | A dedicated specialist should own or independently review a task. |
+| [Skill](skills.html) | Defines a reusable method, standards, decision criteria, and supporting resources. | Any agent needs that capability, including an agent with a different role. |
 | Project instructions | Provide local conventions, project constraints, and preferred ways of working. | All relevant work must respect project-specific rules. |
 
 An agent is not merely a long skill, and a skill does not need its own agent. Agents can use several skills, and one skill can be applied by several agents. The host decides whether to load instructions into the current agent or delegate to another agent.
