@@ -35,6 +35,7 @@ jobs:
           cp README.html _site/README.html
           cp README.md _site/README.md
           cp agentic-ai.html _site/agentic-ai.html
+          cp skills.html _site/skills.html
           cp site.css _site/site.css
           cp -R agents models skills _site/
           for path in examples integrations; do

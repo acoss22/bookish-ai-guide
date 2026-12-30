@@ -42,6 +42,7 @@ An agent is not merely a long skill, and a skill does not need its own agent. Ag
 ## Included blueprints for AI Agents
 
 See the [Agentic AI page](agentic-ai.html) for all agent profiles and their complete role definitions.
+See the [Skills page](skills.html) for the full reusable skill guides and their UI Design references.
 
 - [DevOps Engineer agent](agents/devops-engineer.md): improves CI/CD, infrastructure automation, deployment workflows, and developer platforms.
 - [Site Reliability Engineer agent](agents/site-reliability-engineer.md): focuses on production reliability, observability, service objectives, and incident readiness.
@@ -85,6 +86,7 @@ agent-skill-blueprints/
 ├── README.md
 ├── README.html
 ├── agentic-ai.html
+├── skills.html
 ├── site.css
 ├── README.html
 ├── agentic-ai.html
