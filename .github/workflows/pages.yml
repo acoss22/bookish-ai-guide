@@ -36,6 +36,7 @@ jobs:
           cp README.md _site/README.md
           cp agentic-ai.html _site/agentic-ai.html
           cp skills.html _site/skills.html
+          cp ai-companies.html _site/ai-companies.html
           cp openai.html _site/openai.html
           cp anthropic.html _site/anthropic.html
           cp deepseek.html _site/deepseek.html

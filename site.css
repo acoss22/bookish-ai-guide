@@ -170,15 +170,40 @@
   background: #f6f7ff;
   color: var(--accent);
 }
-.agent-index, .skill-index {
+.provider-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  margin: -1rem 0 2rem;
+  padding: .55rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #f8faff;
+}
+.provider-tab {
+  display: inline-flex;
+  padding: .45rem .75rem;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: var(--muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+.provider-tab:hover { background: #f1f3ff; color: var(--accent); }
+.provider-tab[aria-current="page"] {
+  border-color: #d7ddfa;
+  background: #fff;
+  color: var(--accent);
+}
+.agent-index, .skill-index, .provider-index {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: .65rem;
   padding: 0;
   list-style: none;
 }
-.agent-index li, .skill-index li { margin: 0; }
-.agent-index a, .skill-index a {
+.agent-index li, .skill-index li, .provider-index li { margin: 0; }
+.agent-index a, .skill-index a, .provider-index a {
   display: block;
   height: 100%;
   box-sizing: border-box;
@@ -189,7 +214,7 @@
   font-weight: 600;
   text-decoration: none;
 }
-.agent-index a:hover, .skill-index a:hover { border-color: #b7c0f5; background: #f1f3ff; }
+.agent-index a:hover, .skill-index a:hover, .provider-index a:hover { border-color: #b7c0f5; background: #f1f3ff; }
 .agent-profile, .skill-profile {
   margin: 1.75rem 0;
   padding: clamp(1.2rem, 3vw, 2rem);
@@ -214,5 +239,7 @@
 @media (max-width: 640px) {
   .site-tabs { margin: 0 0 2rem; }
   .site-tab { padding: .6rem .8rem; }
+  .provider-tabs { margin: 0 0 1.75rem; }
+  .provider-tab { padding: .45rem .65rem; }
 }
 

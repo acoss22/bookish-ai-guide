@@ -13,12 +13,13 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 - [Repository layout](#repository-layout)
 - [Build a custom skill](#build-a-custom-skill)
 - [Workflows](#workflows)
-- [OpenAI](#openai)
-- [Anthropic](#anthropic)
-- [DeepSeek](#deepseek)
-- [Google Gemini](#google-gemini)
-- [Microsoft Copilot](#microsoft-copilot)
-- [Perplexity](#perplexity)
+- [AI companies](#ai-companies)
+  - [OpenAI](#openai)
+  - [Anthropic](#anthropic)
+  - [DeepSeek](#deepseek)
+  - [Google Gemini](#google-gemini)
+  - [Microsoft Copilot](#microsoft-copilot)
+  - [Perplexity](#perplexity)
 - [Other AI providers](#other-ai-providers)
 - [Working with agents and skills](#working-with-agents-and-skills)
 - [Other tools or manual use](#other-tools-or-manual-use)
@@ -84,6 +85,7 @@ agent-skill-blueprints/
 ├── README.html
 ├── agentic-ai.html
 ├── skills.html
+├── ai-companies.html
 ├── openai.html
 ├── anthropic.html
 ├── deepseek.html
@@ -183,37 +185,41 @@ For example, a feature workflow might have the Full-Stack Engineer inspect the r
 
 Where a platform supports plugins, these blueprints can also be extended with tool or service integrations. Keep plugin permissions scoped and make consequential external actions explicit.
 
-## OpenAI
+## AI companies
+
+Browse provider-specific notes using the tabs on the [AI Companies page](ai-companies.html).
+
+### OpenAI
 
 **Country of origin:** United States (USA).
 
 Explore the dedicated [OpenAI guide](openai.html) for ChatGPT, Codex, model guidance, permissions, and pricing, with links to official documentation.
 
-## Anthropic
+### Anthropic
 
 **Country of origin:** United States (USA).
 
 Explore the dedicated [Anthropic / Claude guide](anthropic.html) for Claude Code, model choices, API pricing, and official documentation.
 
-## DeepSeek
+### DeepSeek
 
 **Country of origin:** China.
 
 The [DeepSeek page](deepseek.html) is reserved for provider information; product, model, pricing, and integration details will be added later.
 
-## Google Gemini
+### Google Gemini
 
 **Country of origin:** United States (USA) — Google.
 
 The [Google Gemini page](google-gemini.html) is a placeholder; product, model, pricing, and integration details will be added later.
 
-## Microsoft Copilot
+### Microsoft Copilot
 
 **Country of origin:** United States (USA) — Microsoft.
 
 The [Microsoft Copilot page](microsoft-copilot.html) is a placeholder; product, model, pricing, and integration details will be added later.
 
-## Perplexity
+### Perplexity
 
 **Country of origin:** United States (USA) — Perplexity AI.
 
