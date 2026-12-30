@@ -7,43 +7,44 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 ## Table of contents
 
 1. [What an agent and a skill do](#what-an-agent-and-a-skill-do)
-2. [Included blueprints for AI Agents](#included-blueprints-for-ai-agents)
-3. [Prompting](#prompting)
-4. [Repository layout](#repository-layout)
-5. [Build a custom skill](#build-a-custom-skill)
-6. [Workflows](#workflows)
-7. [AI companies](#ai-companies)
-   - 7.1 [Full AI Company Directory](#full-ai-company-directory)
-   - 7.2 [North America](#north-america)
-     - 7.2.1 [OpenAI](#openai)
-     - 7.2.2 [Anthropic](#anthropic)
-     - 7.2.3 [Cohere](#cohere)
-     - 7.2.4 [Google Gemini](#google-gemini)
-     - 7.2.5 [Microsoft Copilot](#microsoft-copilot)
-     - 7.2.6 [Perplexity](#perplexity)
-     - 7.2.7 [Grok](#grok)
-   - 7.3 [Europe](#europe)
-     - 7.3.1 [Mistral AI](#mistral-ai)
-     - 7.3.2 [Proton Lumo](#proton-lumo)
-     - 7.3.3 [Euria](#euria)
-     - 7.3.4 [GreenPT](#greenpt)
-     - 7.3.5 [Aleph Alpha (Luminous & Pharia)](#aleph-alpha-luminous-pharia)
-   - 7.4 [Asia](#asia)
-     - 7.4.1 [DeepSeek](#deepseek)
-     - 7.4.2 [Moonshot AI (Kimi)](#moonshot-ai-kimi)
-     - 7.4.3 [Qwen / Alibaba](#qwen-alibaba)
-     - 7.4.4 [AI21 Labs (Israel)](#ai21-labs-israel)
-     - 7.4.5 [Moreh (South Korea)](#moreh-south-korea)
-     - 7.4.6 [Key Chinese AI Models](#key-chinese-ai-models)
-8. [Cloud AI companies](#cloud-ai-companies)
-9. [AI Personal Assistants](#ai-personal-assistants)
-10. [Other AI providers](#other-ai-providers)
-11. [Working with agents and skills](#working-with-agents-and-skills)
-12. [Other tools or manual use](#other-tools-or-manual-use)
-13. [Design philosophy](#design-philosophy)
-14. [Sources and inspiration](#sources-and-inspiration)
-15. [Project status](#project-status)
-16. [Glossary](#glossary)
+2. [AI main concepts](#ai-main-concepts)
+3. [Included blueprints for AI Agents](#included-blueprints-for-ai-agents)
+4. [Prompting](#prompting)
+5. [Repository layout](#repository-layout)
+6. [Build a custom skill](#build-a-custom-skill)
+7. [Workflows](#workflows)
+8. [AI companies](#ai-companies)
+   - 8.1 [Full AI Company Directory](#full-ai-company-directory)
+   - 8.2 [North America](#north-america)
+     - 8.2.1 [OpenAI](#openai)
+     - 8.2.2 [Anthropic](#anthropic)
+     - 8.2.3 [Cohere](#cohere)
+     - 8.2.4 [Google Gemini](#google-gemini)
+     - 8.2.5 [Microsoft Copilot](#microsoft-copilot)
+     - 8.2.6 [Perplexity](#perplexity)
+     - 8.2.7 [Grok](#grok)
+   - 8.3 [Europe](#europe)
+     - 8.3.1 [Mistral AI](#mistral-ai)
+     - 8.3.2 [Proton Lumo](#proton-lumo)
+     - 8.3.3 [Euria](#euria)
+     - 8.3.4 [GreenPT](#greenpt)
+     - 8.3.5 [Aleph Alpha (Luminous & Pharia)](#aleph-alpha-luminous-pharia)
+   - 8.4 [Asia](#asia)
+     - 8.4.1 [DeepSeek](#deepseek)
+     - 8.4.2 [Moonshot AI (Kimi)](#moonshot-ai-kimi)
+     - 8.4.3 [Qwen / Alibaba](#qwen-alibaba)
+     - 8.4.4 [AI21 Labs (Israel)](#ai21-labs-israel)
+     - 8.4.5 [Moreh (South Korea)](#moreh-south-korea)
+     - 8.4.6 [Key Chinese AI Models](#key-chinese-ai-models)
+9. [Cloud AI companies](#cloud-ai-companies)
+10. [AI Personal Assistants](#ai-personal-assistants)
+11. [Other AI providers](#other-ai-providers)
+12. [Working with agents and skills](#working-with-agents-and-skills)
+13. [Other tools or manual use](#other-tools-or-manual-use)
+14. [Design philosophy](#design-philosophy)
+15. [Sources and inspiration](#sources-and-inspiration)
+16. [Project status](#project-status)
+17. [Glossary](#glossary)
 
 ## What an agent and a skill do
 
@@ -54,6 +55,20 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 | Project instructions | Provide local conventions, project constraints, and preferred ways of working. | All relevant work must respect project-specific rules. |
 
 An agent is not merely a long skill, and a skill does not need its own agent. Agents can use several skills, and one skill can be applied by several agents. The host decides whether to load instructions into the current agent or delegate to another agent.
+
+## AI main concepts
+
+**Artificial intelligence (AI)** is the broad field of building computer systems that perform tasks such as recognizing patterns, understanding language, making predictions, or generating content. **Machine learning (ML)** is one approach within AI: a system learns patterns from examples rather than relying only on rules written by a programmer. **Deep learning** is a kind of ML that uses neural networks with many layers.
+
+### Neural networks and the brain
+
+An artificial neural network is made of connected mathematical units arranged in layers. Each unit combines input values using adjustable weights, then passes a result to the next layer. During training, the system adjusts those weights to improve its outputs on examples.
+
+The name and basic inspiration come from the way biological neurons connect and pass signals, but the similarity is limited: artificial units are simple calculations, not realistic brain cells. A neural network is not a digital brain, and using one does not by itself imply human-like understanding or consciousness.
+
+### How neural networks relate to AI
+
+Neural networks are one family of AI models, not a synonym for AI. Many current systems—including image recognition and large language models—use deep neural networks; other AI methods do not. In a neural network layer, many calculations can also run at the same time on hardware such as GPUs. This computational parallelism helps process large models and datasets, and is distinct from the loose analogy to biological brains.
 
 ## Included blueprints for AI Agents
 
