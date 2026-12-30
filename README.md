@@ -27,12 +27,14 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
     - [Proton Lumo](#proton-lumo)
     - [Euria](#euria)
     - [GreenPT](#greenpt)
+    - [Aleph Alpha (Luminous & Pharia)](#aleph-alpha-luminous-pharia)
   - [Asia](#asia)
     - [DeepSeek](#deepseek)
     - [Moonshot AI (Kimi)](#moonshot-ai-kimi)
     - [Qwen / Alibaba](#qwen-alibaba)
     - [AI21 Labs (Israel)](#ai21-labs-israel)
     - [Moreh (South Korea)](#moreh-south-korea)
+    - [Key Chinese AI Models](#key-chinese-ai-models)
 - [Cloud AI companies](#cloud-ai-companies)
 - [AI Personal Assistants](#ai-personal-assistants)
 - [Other AI providers](#other-ai-providers)
@@ -300,6 +302,12 @@ Euria is Infomaniak's sovereign AI assistant. Infomaniak highlights privacy and 
 
 GreenPT is a European AI platform offering chat, meetings, and developer APIs. Its site emphasizes EU-based data processing and reporting energy use and CO₂ per response. See the [GreenPT guide](greenpt.html), [official site](https://greenpt.ai/), [about page](https://greenpt.com/about), or [developer documentation](https://docs.greenpt.ai/).
 
+#### Aleph Alpha (Luminous & Pharia)
+
+**Country of origin:** Germany. **Continent:** Europe.
+
+Aleph Alpha's earlier offerings include the Luminous model family and Pharia products. Its current model pages highlight Bienenelfe 1.1, described as fluent in German and English. Aleph Alpha also announced that its business combination with Cohere completed on December 23, 2026. See the [official model overview](https://aleph-alpha.com/models-overview/), [Bienenelfe 1.1](https://aleph-alpha.com/bienenelfe/), and [combination announcement](https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/).
+
 ### Asia
 
 #### DeepSeek
@@ -331,6 +339,14 @@ AI21 Labs develops enterprise AI systems, including the Jamba family of open mod
 **Country of origin:** South Korea. **Continent:** Asia.
 
 Moreh develops software for AI inference across heterogeneous accelerators. Its official history notes that the company incorporated its headquarters in the United States in 2021. See the [Moreh guide](moreh.html) or [official site](https://moreh.io/).
+
+#### Key Chinese AI Models
+
+- **ERNIE (Baidu):** Baidu's model family; see the [ERNIE assistant](https://chat.baidu.com/).
+- **Qwen (Alibaba):** Alibaba Cloud's large language and multimodal model family; see the [Qwen guide](qwen.html).
+- **Hunyuan (Tencent):** Tencent's generative AI model family; see [Tencent Hunyuan](https://hunyuan.tencent.com/).
+- **GLM (Zhipu AI / Z.ai):** Zhipu AI's GLM model family; Z.ai's assistant currently identifies GLM-5.3-Flash as its underlying model. See [Z.ai](https://z.ai/).
+- **Kimi (Moonshot AI):** Moonshot AI's model and assistant family; see the [Moonshot AI guide](moonshot-ai.html).
 
 ## Cloud AI companies
 
