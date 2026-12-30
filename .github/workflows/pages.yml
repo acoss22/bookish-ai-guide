@@ -49,6 +49,8 @@ jobs:
           cp grok.html _site/grok.html
           cp lumo.html _site/lumo.html
           cp euria.html _site/euria.html
+          cp greenpt.html _site/greenpt.html
+          cp qwen.html _site/qwen.html
           cp site.css _site/site.css
           cp -R agents models skills _site/
           for path in examples integrations; do

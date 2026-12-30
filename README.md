@@ -25,10 +25,11 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
     - [Mistral AI](#mistral-ai)
     - [Proton Lumo](#proton-lumo)
     - [Euria](#euria)
+    - [GreenPT](#greenpt)
   - [Asia](#asia)
     - [DeepSeek](#deepseek)
-    - [Moonshot AI](#moonshot-ai)
-    - [Kimi](#kimi)
+    - [Moonshot AI (Kimi)](#moonshot-ai-kimi)
+    - [Qwen / Alibaba](#qwen-alibaba)
 - [Cloud AI companies](#cloud-ai-companies)
 - [AI Personal Assistants](#ai-personal-assistants)
 - [Other AI providers](#other-ai-providers)
@@ -104,11 +105,13 @@ agent-skill-blueprints/
 ├── microsoft-copilot.html
 ├── perplexity.html
 ├── moonshot-ai.html
-├── kimi.html
+├── kimi.html (legacy redirect)
 ├── mistral-ai.html
 ├── grok.html
 ├── lumo.html
 ├── euria.html
+├── greenpt.html
+├── qwen.html
 ├── site.css
 ├── .github/
 │   ├── skills/
@@ -273,6 +276,12 @@ Lumo is Proton's confidential AI chat assistant. See the [Lumo guide](lumo.html)
 
 Euria is Infomaniak's sovereign AI assistant. Infomaniak highlights privacy and says Euria's energy is used to heat homes. See the [Euria guide](euria.html) or [official Euria page](https://euria.infomaniak.com/).
 
+#### GreenPT
+
+**Organization:** GreenPT BV. **Country of origin:** Netherlands. **Continent:** Europe.
+
+GreenPT is a European AI platform offering chat, meetings, and developer APIs. Its site emphasizes EU-based data processing and reporting energy use and CO₂ per response. See the [GreenPT guide](greenpt.html), [official site](https://greenpt.ai/), [about page](https://greenpt.com/about), or [developer documentation](https://docs.greenpt.ai/).
+
 ### Asia
 
 #### DeepSeek
@@ -281,17 +290,17 @@ Euria is Infomaniak's sovereign AI assistant. Infomaniak highlights privacy and 
 
 The [DeepSeek page](deepseek.html) is reserved for provider information; product, model, pricing, and integration details will be added later.
 
-#### Moonshot AI
+#### Moonshot AI (Kimi)
 
 **Country of origin:** China. **Continent:** Asia.
 
-Visit [Moonshot AI](https://www.moonshot.ai/), try [Kimi](https://www.kimi.ai/), or explore the [Kimi API platform](https://platform.kimi.ai).
+Moonshot AI develops the Kimi assistant and model family; Kimi is a product, not a separate company. Visit [Moonshot AI](https://www.moonshot.ai/), [Kimi](https://www.kimi.ai/), or the [Kimi API platform](https://platform.kimi.ai/). The former [Kimi guide URL](kimi.html) redirects to the combined profile.
 
-#### Kimi
+#### Qwen / Alibaba
 
-**Organization:** Moonshot AI. **Country of origin:** China. **Continent:** Asia.
+**Organization:** Alibaba Cloud / Alibaba Group. **Country of origin:** China. **Continent:** Asia.
 
-Kimi is an AI assistant and model family developed by Moonshot AI, not a separate company. See the [Kimi guide](kimi.html), [Kimi assistant](https://www.kimi.ai/), and [Kimi API platform](https://platform.kimi.ai/).
+Qwen is Alibaba Cloud's family of large language and multimodal models, and Alibaba's Qwen app provides an AI assistant. See the [Qwen guide](qwen.html), [Qwen chat](https://qwen.ai/), [Alibaba Cloud Qwen page](https://www.alibabacloud.com/en/solutions/generative-ai/qwen), or [Alibaba Group](https://www.alibabagroup.com/en-US/about-alibaba).
 
 ## Cloud AI companies
 
@@ -308,6 +317,8 @@ This section lists personal-assistant products separately from the provider guid
 - [ChatGPT Dot](openai.html#chatgpt-dots)
 - [Lumo (Proton)](lumo.html)
 - [Euria (Infomaniak)](euria.html)
+- [GreenPT Chat](greenpt.html)
+- [Qwen Chat (Alibaba)](qwen.html)
 - [Siri AI (Apple)](https://www.apple.com/apple-intelligence/)
 
 ## Other AI providers
