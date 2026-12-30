@@ -20,6 +20,7 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
   - [Google Gemini](#google-gemini)
   - [Microsoft Copilot](#microsoft-copilot)
   - [Perplexity](#perplexity)
+- [AI Personal Assistants](#ai-personal-assistants)
 - [Other AI providers](#other-ai-providers)
 - [Working with agents and skills](#working-with-agents-and-skills)
 - [Other tools or manual use](#other-tools-or-manual-use)
@@ -224,6 +225,14 @@ The [Microsoft Copilot page](microsoft-copilot.html) is a placeholder; product, 
 **Country of origin:** United States (USA) — Perplexity AI.
 
 The [Perplexity page](perplexity.html) is a placeholder; product, model, pricing, and integration details will be added later.
+
+## AI Personal Assistants
+
+This section lists personal-assistant products separately from the provider guides:
+
+- Muse
+- Grok bot
+- [ChatGPT Dot](openai.html#chatgpt-dots)
 
 ## Other AI providers
 
