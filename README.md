@@ -16,6 +16,9 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 - [OpenAI](#openai)
 - [Anthropic](#anthropic)
 - [DeepSeek](#deepseek)
+- [Google Gemini](#google-gemini)
+- [Microsoft Copilot](#microsoft-copilot)
+- [Perplexity](#perplexity)
 - [Other AI providers](#other-ai-providers)
 - [Working with agents and skills](#working-with-agents-and-skills)
 - [Other tools or manual use](#other-tools-or-manual-use)
@@ -84,6 +87,9 @@ agent-skill-blueprints/
 ├── openai.html
 ├── anthropic.html
 ├── deepseek.html
+├── google-gemini.html
+├── microsoft-copilot.html
+├── perplexity.html
 ├── site.css
 ├── agents/
 │   ├── cybersecurity-engineer.md
@@ -194,6 +200,24 @@ Explore the dedicated [Anthropic / Claude guide](anthropic.html) for Claude Code
 **Country of origin:** China.
 
 The [DeepSeek page](deepseek.html) is reserved for provider information; product, model, pricing, and integration details will be added later.
+
+## Google Gemini
+
+**Country of origin:** United States (USA) — Google.
+
+The [Google Gemini page](google-gemini.html) is a placeholder; product, model, pricing, and integration details will be added later.
+
+## Microsoft Copilot
+
+**Country of origin:** United States (USA) — Microsoft.
+
+The [Microsoft Copilot page](microsoft-copilot.html) is a placeholder; product, model, pricing, and integration details will be added later.
+
+## Perplexity
+
+**Country of origin:** United States (USA) — Perplexity AI.
+
+The [Perplexity page](perplexity.html) is a placeholder; product, model, pricing, and integration details will be added later.
 
 ## Other AI providers
 

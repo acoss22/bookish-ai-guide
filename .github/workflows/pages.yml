@@ -39,6 +39,9 @@ jobs:
           cp openai.html _site/openai.html
           cp anthropic.html _site/anthropic.html
           cp deepseek.html _site/deepseek.html
+          cp google-gemini.html _site/google-gemini.html
+          cp microsoft-copilot.html _site/microsoft-copilot.html
+          cp perplexity.html _site/perplexity.html
           cp site.css _site/site.css
           cp -R agents models skills _site/
           for path in examples integrations; do
