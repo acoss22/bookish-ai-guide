@@ -1,6 +1,6 @@
 # Hi, welcome to this AI guide!
 
-This is a collection of reusable AI agent definitions, skills, workflows, model guidance, and reference templates for building specialized, reliable AI assistants.
+This AI guide walks you through reusable AI agents, skills, workflows, model guidance, and reference templates for building specialized, reliable AI assistants.
 
 This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, Cybersecurity Engineer, QA Engineer, DevOps Engineer, Site Reliability Engineer, Technical Writer, and Prompt Engineer agents, plus reusable UI Design, Code Review, Testing, Accessibility, Security Review, Documentation, Operational Reliability, Prompting, and Atomic UI Components skills. The design content is intentionally independent of any framework, product, or visual style.
 
