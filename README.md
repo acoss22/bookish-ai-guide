@@ -8,7 +8,7 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 
 - [Glossary](#glossary)
 - [What an agent and a skill do](#what-an-agent-and-a-skill-do)
-- [Included blueprints](#included-blueprints)
+- [Included blueprints for AI Agents](#included-blueprints-for-ai-agents)
 - [Prompting](#prompting)
 - [Repository layout](#repository-layout)
 - [Build a custom skill](#build-a-custom-skill)
@@ -29,23 +29,6 @@ This project includes UX Specialist, UI Designer, Full-Stack Software Engineer, 
 - [Sources and inspiration](#sources-and-inspiration)
 - [Project status](#project-status)
 
-## Glossary
-
-| Term | Definition |
-| --- | --- |
-| **Agent** | An AI assistant configured with a role, responsibilities, boundaries, and deliverables that uses task context and available tools to do work. |
-| **`AGENTS.md`** | A Markdown file containing persistent project or user instructions for a coding agent. It provides context and conventions; it is not itself an agent or a workflow. |
-| **Skill** | A reusable set of instructions for a specific capability, such as testing or accessibility, that an agent can apply when relevant. |
-| **Workflow** | An ordered process that coordinates people, agents, and skills, with defined inputs, handoffs, approval points, and completion checks. |
-| **Prompt** | A request that tells an AI what result is wanted, with relevant context, output expectations, and boundaries as needed. |
-| **Plugin** | A platform-specific integration that can connect an assistant to tools or external services, subject to its permissions. |
-| **Model** | The AI system selected to interpret context and generate a response or perform a task; available capabilities and settings vary. |
-| **Sandbox** | A constrained execution environment that limits which local files, commands, or network resources an agent can access. |
-| **Permission mode** | A setting that combines or selects access boundaries and approval behavior for agent actions. |
-| **Dot** | ChatGPT's always-on agent feature for ongoing work; distinct from the portable agent definitions in this repository. |
-
-For platform-specific terminology, see [OpenAI's Codex glossary](https://learn.chatgpt.com/docs/glossary).
-
 ## What an agent and a skill do
 
 | Artifact | Responsibility | Use when |
@@ -56,7 +39,7 @@ For platform-specific terminology, see [OpenAI's Codex glossary](https://learn.c
 
 An agent is not merely a long skill, and a skill does not need its own agent. Agents can use several skills, and one skill can be applied by several agents. The host decides whether to load instructions into the current agent or delegate to another agent.
 
-## Included blueprints
+## Included blueprints for AI Agents
 
 - [DevOps Engineer agent](agents/devops-engineer.md): improves CI/CD, infrastructure automation, deployment workflows, and developer platforms.
 - [Site Reliability Engineer agent](agents/site-reliability-engineer.md): focuses on production reliability, observability, service objectives, and incident readiness.
@@ -337,3 +320,20 @@ The instructions in this repository are independently written. They are informed
 Initial blueprint. The example prompts are provided for evaluation, not as evidence of tested model behavior. Test in your intended platforms and projects before relying on output in production. Review changes in actual rendered interfaces and user flows.
 
 Before publishing, choose a license for the repository (MIT or Apache-2.0 are common options for reusable templates), add a LICENSE file, and confirm any included third-party resources are permitted for redistribution. No third-party assets or copied skill text are included.
+
+## Glossary
+
+| Term | Definition |
+| --- | --- |
+| **Agent** | An AI assistant configured with a role, responsibilities, boundaries, and deliverables that uses task context and available tools to do work. |
+| **`AGENTS.md`** | A Markdown file containing persistent project or user instructions for a coding agent. It provides context and conventions; it is not itself an agent or a workflow. |
+| **Skill** | A reusable set of instructions for a specific capability, such as testing or accessibility, that an agent can apply when relevant. |
+| **Workflow** | An ordered process that coordinates people, agents, and skills, with defined inputs, handoffs, approval points, and completion checks. |
+| **Prompt** | A request that tells an AI what result is wanted, with relevant context, output expectations, and boundaries as needed. |
+| **Plugin** | A platform-specific integration that can connect an assistant to tools or external services, subject to its permissions. |
+| **Model** | The AI system selected to interpret context and generate a response or perform a task; available capabilities and settings vary. |
+| **Sandbox** | A constrained execution environment that limits which local files, commands, or network resources an agent can access. |
+| **Permission mode** | A setting that combines or selects access boundaries and approval behavior for agent actions. |
+| **Dot** | ChatGPT's always-on agent feature for ongoing work; distinct from the portable agent definitions in this repository. |
+
+For platform-specific terminology, see [OpenAI's Codex glossary](https://learn.chatgpt.com/docs/glossary).
